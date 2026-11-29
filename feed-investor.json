@@ -1,15 +1,46 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T15:34:44.570Z",
+  "updatedAt": "2026-11-29T15:36:58.361Z",
   "items": [
     {
-      "id": "rss-google_news_cn_36kr_deals-6z9b0x",
+      "id": "rss-google_news_cn_36kr_deals-ckq1ad",
       "type": "funding",
-      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Jb2xuLUVja3Ric3ljRy1yR053TGNma0ZaZDlONlNTT0lxdU9Hd1g2Q1lRYy1qSjN1YmpTNEd4alV2MUlrUEZmNmRMZjJzdw?oc=5",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fdS1rMDU3U1FTcE50SWQ2TFhQNVJFS1pCMG1Na2dKdmlYckZxdlU4ei14NWJsVEtwLWxZQkNYTG9tcWR4Y01FS1AxMXJyUQ?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-27T17:10:00.000Z",
-      "summaryHint": "融资数千万元，律动造物想让材料AI从实验室走进工厂 &nbsp;&nbsp; 36Kr",
+      "publishedAt": "2026-11-28T16:13:00.000Z",
+      "summaryHint": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "20亿元"
+    },
+    {
+      "id": "rss-qbitai-9bskn",
+      "type": "funding",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-28T14:38:56.000Z",
+      "summaryHint": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "tags": [
+        "china",
+        "funding",
+        "deal_signal"
+      ],
+      "amount": "200亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-1ioli",
+      "type": "funding",
+      "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏-36氪 - 36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WQnFmSFJaU3pNdU5oRlgwU2Vmd2NEWElZa25PenNnUlpFSU12WkNCUjhOUTR4QWZ1ajlsWHNuT016UHA0OEJnVy1mXzhDRm5n?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-11-28T09:07:07.000Z",
+      "summaryHint": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏-36氪 &nbsp;&nbsp; 36kr.com",
       "tags": [
         "china",
         "funding",
@@ -18,13 +49,13 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-xjwps7",
+      "id": "rss-google_news_cn_36kr_deals-5w4tir",
       "type": "funding",
-      "title": "融资数百万美金 未来序列打造人人可拥有的AI互动游戏 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93Y0RhU3ZvWjhjYTZzN2xfY0h6V3A3VlVxdkVrbUpKM0NmRThZOXlOSHUtV1FnYTVhQ2dQTmY2dUsyN2VmVWJTd19ZSlRvMng3UnFZ?oc=5",
+      "title": "融资数千万元 律动造物推动材料AI从实验室走进工厂 - eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GUHNfcVZ5M1ktOWVtNUFTSHpjM2xIUGQ3eVFkWkJCMzBWeFBDOFppWUhVODZzcEJYWkkxZmo4Z2Y2bFBtX1Vqd2JuaGJwYXYyNzZJ?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-27T17:05:00.000Z",
-      "summaryHint": "融资数百万美金 未来序列打造人人可拥有的AI互动游戏 &nbsp;&nbsp; eu.36kr.com",
+      "publishedAt": "2026-11-27T17:10:00.000Z",
+      "summaryHint": "融资数千万元 律动造物推动材料AI从实验室走进工厂 &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
@@ -67,11 +98,11 @@
     {
       "id": "rss-google_news_cn_36kr_deals-u139um",
       "type": "funding",
-      "title": "英伟达押注获6000万美元融资 这家AI实验室能否让虚拟人教好学生？ - 36Kr",
+      "title": "英伟达押注获6000万美元融资 这家AI实验室能否让虚拟人教好学生？ - eu.36kr.com",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zV3RrUzRkWFRtZWZXVW9VejJFamY4TGZEMjN2NmR4eXNkQ0NsRm5HaDB3b3FPX1RMVnl4Um9Pek9udS1YQ0dlNzlaYjMyenc3eEFZ?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-11-25T07:18:00.000Z",
-      "summaryHint": "英伟达押注获6000万美元融资 这家AI实验室能否让虚拟人教好学生？ &nbsp;&nbsp; 36Kr",
+      "summaryHint": "英伟达押注获6000万美元融资 这家AI实验室能否让虚拟人教好学生？ &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
@@ -79,6 +110,22 @@
         "deal_signal"
       ],
       "amount": "6000万"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-8ebe5m",
+      "type": "funding",
+      "title": "荷兰AI芯片公司Axelera洽谈融资4亿美元，并寻求数亿欧元欧盟补贴 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Z0JuR3AxUFNpeDFpa0hVTWZuZVdjbzRFZEwwbGQzUHRiNm5UcnVROWJFWHhGZ3FmU0c0UW5LbHdTUHpPcEVWWGJjV29CbE95WUhobndPdnFrOHQzNUE?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-11-24T07:44:15.000Z",
+      "summaryHint": "荷兰AI芯片公司Axelera洽谈融资4亿美元，并寻求数亿欧元欧盟补贴 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "4亿"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-3l2qp1",
@@ -97,29 +144,13 @@
       "amount": "2000万"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-tk61ms",
-      "type": "funding",
-      "title": "荷兰AI芯片公司Axelera洽谈融资4亿美元，并寻求数亿欧元欧盟补贴 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jWkJjSVhXUW1JRWotWVBLa0xZWlZnZlhITDdvaUhvaE15T2hiM2dXckhUeFhVV2tfNmhpc2FCbDFFZVQ0bGpwdHRIZUxFYldteXpTZWZPWlA?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-23T15:20:00.000Z",
-      "summaryHint": "荷兰AI芯片公司Axelera洽谈融资4亿美元，并寻求数亿欧元欧盟补贴 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "4亿"
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-9ww59y",
       "type": "funding",
-      "title": "99后创业者获三轮融资 用AI重新定义投资交易｜36氪独家首发 - 36Kr",
+      "title": "99后创业者获三轮融资 用AI重新定义投资交易｜36氪独家首发 - eu.36kr.com",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5lRlNWdm02YjR5R3diRklxS2RsRl9IY0g5SzVPTFlYNHRRU0Z4bkVNbVJ4ZlFWX3hjbW1YTTdnNWRZUkdCaXFlbmdvMWhhVE1tZ3FN?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-11-22T15:37:00.000Z",
-      "summaryHint": "99后创业者获三轮融资 用AI重新定义投资交易｜36氪独家首发 &nbsp;&nbsp; 36Kr",
+      "summaryHint": "99后创业者获三轮融资 用AI重新定义投资交易｜36氪独家首发 &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
@@ -128,148 +159,130 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-1vb8gm",
-      "type": "funding",
-      "title": "数治云轻量本体补工业AI数据断层，启动新融资-36氪 - www.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VcUg3NDh6M2dnODVUQkhLNjRxWWpKVXR6aWpiMkFWeGd0LTNGRWVyMGpETDVnb2NxZkpiZC1lMVBOUnJ5RnczWGxWQnQzWnkw?oc=5",
+      "id": "rss-qbitai-rsxli4",
+      "type": "news",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T14:27:27.000Z",
+      "summaryHint": "辍学并加入AI实验室",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-qnloo7",
+      "type": "news",
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T14:27:14.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-iboesa",
+      "type": "news",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-djggom",
+      "type": "news",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-1oz5zt",
+      "type": "news",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-hbgp08",
+      "type": "news",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "summaryHint": "让安全训练持续获得新的挑战与反馈",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-qq2wht",
+      "type": "news",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T04:20:03.000Z",
+      "summaryHint": "怕是要被Claude给搅黄了",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-97evwm",
+      "type": "news",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-29T03:30:12.000Z",
+      "summaryHint": "马斯克：亟需反内鬼机制",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-u1k0nt",
+      "type": "news",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "source": "qbitai",
+      "publishedAt": "2026-11-28T14:29:15.000Z",
+      "summaryHint": "这两天转投Gemini的有福了！",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-keii50",
+      "type": "news",
+      "title": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系/ 淘宝成为韩国增速最快的电商平台-36氪 - 36kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RR3N4RUF3UG16ZVZfQ0J2TlBnTnJvNEptV0tUMVNaczR3NmZvbW4xa2JsQ1RKcm9YT3RHQ1Y5VG93bU1GMS1IbWZRLVpoT2V2?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-22T14:07:00.000Z",
-      "summaryHint": "数治云轻量本体补工业AI数据断层，启动新融资-36氪 &nbsp;&nbsp; www.36kr.com",
+      "publishedAt": "2026-11-28T12:49:00.000Z",
+      "summaryHint": "中国公司全球化周报｜商米发布商业物理AI L1-L5分级体系/ 淘宝成为韩国增速最快的电商平台-36氪 &nbsp;&nbsp; 36kr",
       "tags": [
         "china",
         "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-qbitai-bmrgv9",
-      "type": "news",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-28T14:12:50.000Z",
-      "summaryHint": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-vgc50g",
-      "type": "news",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-28T12:53:02.000Z",
-      "summaryHint": "这还只是热身",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-fb19g4",
-      "type": "news",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-28T12:42:37.000Z",
-      "summaryHint": "六种检查全通过",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-pw8lor",
-      "type": "news",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "url": "https://www.qbitai.com/2026/11/513463.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-28T12:25:48.000Z",
-      "summaryHint": "为了证明黎曼猜想，他已经准备了十几年",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ug4f8e",
-      "type": "news",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-28T05:54:46.000Z",
-      "summaryHint": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-i2trzo",
-      "type": "news",
-      "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
-      "url": "https://www.qbitai.com/2026/11/513352.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-27T14:07:33.000Z",
-      "summaryHint": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-uv1kmx",
-      "type": "news",
-      "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
-      "url": "https://www.qbitai.com/2026/11/513346.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-27T11:18:24.000Z",
-      "summaryHint": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-7z06iz",
-      "type": "news",
-      "title": "韦东奕再获大奖！攻克近140年数学难题，获两位院士共同提名",
-      "url": "https://www.qbitai.com/2026/11/513320.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-27T07:39:18.000Z",
-      "summaryHint": "淡泊名利，实至名归🎉",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-j0k9y4",
-      "type": "news",
-      "title": "DeepSeek APP突然更新账单，网友：要收费了？",
-      "url": "https://www.qbitai.com/2026/11/513305.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-27T07:29:10.000Z",
-      "summaryHint": "网页App双端亮出聊天账单",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-hjaxrv",
-      "type": "news",
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "source": "qbitai",
-      "publishedAt": "2026-11-27T07:01:20.000Z",
-      "summaryHint": "地图能随时修，记忆能跨任务用",
-      "tags": [
-        "china",
-        "funding"
+        "deal_rss"
       ]
     },
     {
@@ -294,34 +307,6 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-11-26T10:33:00.000Z",
       "summaryHint": "去泡沫期，阿里投了第一家量子公司-36氪 &nbsp;&nbsp; 36kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-yvk82a",
-      "type": "news",
-      "title": "AI若暴雷，美国经济真伤不起？-36氪 - www.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02Q2NXenk5YXgwZ1k1NnR1UjN4ZVJsaTVwTWNpWUJTZHVyMDNtb1YwVVN3TnJZSG55VlhRaTI2QmZvRHF4NndDd3NJbVV3T00?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-25T12:23:59.000Z",
-      "summaryHint": "AI若暴雷，美国经济真伤不起？-36氪 &nbsp;&nbsp; www.36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-3rdba0",
-      "type": "news",
-      "title": "黄仁勋重返英伟达，“欢呼声”没撑过24小时，人工智能信贷市场巨震，知名策略师发出最新警告 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfeFJBQndFRXBmR25sOHJSQjJlMkJ6TkdWM25fUzRQb0xBTnNPX24taU16S1F0ODhvTVowYUhSN1BFbGNRWUdRUDZxQ2h3UQ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-24T17:39:00.000Z",
-      "summaryHint": "黄仁勋重返英伟达，“欢呼声”没撑过24小时，人工智能信贷市场巨震，知名策略师发出最新警告 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
