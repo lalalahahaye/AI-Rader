@@ -1,21 +1,54 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:42:54.188Z",
+  "updatedAt": "2026-12-07T19:39:29.799Z",
   "items": [
     {
-      "id": "rss-google_news_cn_36kr_deals-vspr67",
+      "id": "rss-google_news_cn_36kr_deals-b7z3yh",
       "type": "funding",
-      "title": "用AI赋予日常物品人格 弥拉弥卡开启融资探索 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ENTBpamZ4cERUUXl3dkN4Yk1YcEJwSXcwLXlSZ19pQWsycVlwR3Y0eUVDYVNQMnN2MklyZW9VN0w4dDVOak1oaUNkcDQzdlRxQ3lj?oc=5",
+      "title": "「开物纪」完成近 1 亿美元 Pre-A 轮融资， 以 AI 重构材料创新产业链 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jdVJqOEhKRXlDVFFid0M2cWdHcXd2Ykh3a1pJZHhaVnVQVWQ0THlqTDJ2M0Q3NGhoODhrOWNjSDNSZXNVY0s4QU5PeXd3Yjh5?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-05T20:22:00.000Z",
-      "summaryHint": "用AI赋予日常物品人格 弥拉弥卡开启融资探索 &nbsp;&nbsp; 36Kr",
+      "publishedAt": "2026-12-07T06:43:41.000Z",
+      "summaryHint": "「开物纪」完成近 1 亿美元 Pre-A 轮融资， 以 AI 重构材料创新产业链 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "Pre-A",
+      "amount": "1亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-zfzoul",
+      "type": "funding",
+      "title": "用AI赋予日常物品人格，弥拉弥卡寻求融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NNmVzblFqYml1X0dNV1o5ajk0eFJQRXJyem5yWTVKdVFFRUp3c0c3WDdGREhGLXVob05tN1FxTmRRWG01c2lkNWFSUHFrYkNf?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-06T12:55:20.000Z",
+      "summaryHint": "用AI赋予日常物品人格，弥拉弥卡寻求融资 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
         "deal_rss",
         "deal_signal"
       ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-27oqqe",
+      "type": "funding",
+      "title": "AI破局人岗错配痛点，元缘启动天使轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82SHFnM3JKNjE4aUl0elBrWlVFd01ZdldobVRwNUg0b0RBQzl0QmUtMFlNSUU3d203WDhUREtZOFMyM3dmSmtpdDF6SEdiZE5l?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-06T07:25:42.000Z",
+      "summaryHint": "AI破局人岗错配痛点，元缘启动天使轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-xmw9ta",
@@ -35,13 +68,28 @@
       "amount": "2千万"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-frlkal",
+      "id": "rss-google_news_cn_36kr_deals-3f1yxh",
       "type": "funding",
       "title": "11月投融资：食品饮料缺席，资本开始押注“个人创造力” - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pVEdWSmVNQ2ptLVlDelZRUnRCa1ZUSXBnaTBiTTdzdUVfSTZDZzdQb1g4OU00cmUwTlRWZVduY2dDUmhDZVlGMDM1UzZLaGc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rN2xDSFd3d2tGRThJYnZQOWEyQVRuZDZ2UFpxcWNsNFpOcTRQbzRxU2psTHpGOXd0VGpUQWJ1NWtZM0gwWFZ0TnhzSEl6U1px?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-04T08:37:52.000Z",
       "summaryHint": "11月投融资：食品饮料缺席，资本开始押注“个人创造力” &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-cqamev",
+      "type": "funding",
+      "title": "大屏AI虚拟人，寻求新一轮融资-36氪 - www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CT2JXTDZzXzFuMFZzSzBsc3dpcEdPNWp3RXExYlUtYzVORWUwQ2pFTE84YlQ4cVJ5YUlKc0dIOHQ2SV9UaGhhMXdHbnY2TTNy?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-04T04:29:58.000Z",
+      "summaryHint": "大屏AI虚拟人，寻求新一轮融资-36氪 &nbsp;&nbsp; www.36kr.com",
       "tags": [
         "china",
         "funding",
@@ -64,37 +112,6 @@
         "deal_signal"
       ],
       "amount": "200亿"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-3siim",
-      "type": "funding",
-      "title": "大屏AI虚拟人项目开启新一轮融资 智能数字人创新赛道寻求资本合作 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2XzdOVExkaVNOT0VaeGlDcGtMREZjTUJpSzdINFd4a2M3M1cyR000eUdTUkRtOE5GcFhyOGt5VGNPQjVKNnlJS3JhaVNNZ2w3a1FN?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-03T11:57:00.000Z",
-      "summaryHint": "大屏AI虚拟人项目开启新一轮融资 智能数字人创新赛道寻求资本合作 &nbsp;&nbsp; 36氪",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-c2jjuu",
-      "type": "funding",
-      "title": "万象智维OmniMind完成近亿元天使轮融资，打造面向个人终端与家庭能源的端侧AI基础设施——星连被投动态 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1aUlsVUViZWZQYzgxeDBmX1QtVk45V3l5TmV5YVo0WjZ2VUg5Z1lRVDBnRUpsb0JRb0FqVVJFdVhCcmF6T3VKNE0yZ0wtLWE1?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-03T06:31:27.000Z",
-      "summaryHint": "万象智维OmniMind完成近亿元天使轮融资，打造面向个人终端与家庭能源的端侧AI基础设施——星连被投动态 &nbsp;&nbsp; 36氪",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-s5arp8",
@@ -143,161 +160,130 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-p42ma",
-      "type": "funding",
-      "title": "智元机器人再获融资 累计融资金额突破600亿创行业新纪录 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1SHZXYUpLVUdkWFRTQkU5YUxaN3pleDVadWhFbndIQjFvUEhqSUtBUjNENlN2MjRQUGJyQ1QwYmd4SEhaQ2VhU3ZGUHI3MVVtakZj?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-30T19:53:00.000Z",
-      "summaryHint": "智元机器人再获融资 累计融资金额突破600亿创行业新纪录 &nbsp;&nbsp; eu.36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "600亿"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-h8437n",
-      "type": "funding",
-      "title": "Anthropic上市当日 OpenAI融资逻辑全面失效 生成式AI融资格局迎来历史性拐点 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CS19JUGdiNXR6WFdfYmp6bVhxYUtvVGlRRmtVVHMwVklvaXFqQ193OTk0aXVnMlNjTEdGOWtZNVRKTjBPa2IxYk41WmNBNVpSaW5V?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-11-30T18:29:00.000Z",
-      "summaryHint": "Anthropic上市当日 OpenAI融资逻辑全面失效 生成式AI融资格局迎来历史性拐点 &nbsp;&nbsp; 36氪",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-qbitai-y2p2za",
+      "id": "rss-qbitai-kzt2wu",
       "type": "news",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "url": "https://www.qbitai.com/2026/12/515849.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-06T04:13:24.000Z",
-      "summaryHint": "Agent框架也有苦涩的教训",
+      "publishedAt": "2026-12-07T10:21:18.000Z",
+      "summaryHint": "20万用户验证、覆盖29省招录库",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-kdu771",
+      "id": "rss-qbitai-mvzkhm",
       "type": "news",
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "url": "https://www.qbitai.com/2026/12/515845.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-06T04:01:42.000Z",
-      "summaryHint": "皮衣换成了夹克，没变的是面临的危机。",
+      "publishedAt": "2026-12-07T09:22:45.000Z",
+      "summaryHint": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-p2hinn",
+      "id": "rss-qbitai-3mw0f8",
       "type": "news",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "url": "https://www.qbitai.com/2026/12/515814.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T09:22:59.000Z",
-      "summaryHint": "循环放进编码器，真的更有用吗？",
+      "publishedAt": "2026-12-07T08:03:39.000Z",
+      "summaryHint": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-jx5bms",
+      "id": "rss-qbitai-bijw70",
       "type": "news",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "url": "https://www.qbitai.com/2026/12/515803.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T09:19:34.000Z",
-      "summaryHint": "Anthropic公开历代Claude训练底牌",
+      "publishedAt": "2026-12-07T07:47:59.000Z",
+      "summaryHint": "算力基础设施发展迎来基于RSI的第三次跃迁",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-9fn8ta",
+      "id": "rss-qbitai-2qx8mi",
       "type": "news",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "title": "就在周三！MEET2027就要来了！",
+      "url": "https://www.qbitai.com/2026/12/515731.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T09:13:19.000Z",
-      "summaryHint": "1999年，Agent就得有记忆了",
+      "publishedAt": "2026-12-07T07:26:50.000Z",
+      "summaryHint": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-p24rtp",
+      "id": "rss-qbitai-x1t1uy",
       "type": "news",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T09:05:18.000Z",
-      "summaryHint": "两条技术路线，寻找四维空间的反例",
+      "publishedAt": "2026-12-07T07:21:56.000Z",
+      "summaryHint": "还有福利可以领取",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-jz9smg",
+      "id": "rss-qbitai-kvk4xi",
       "type": "news",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "url": "https://www.qbitai.com/2026/12/515687.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T07:43:14.000Z",
-      "summaryHint": "MiniCPM5-15B-A2.5B，了解一下~",
+      "publishedAt": "2026-12-07T06:21:22.000Z",
+      "summaryHint": "奥特曼：我根本没派活",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-qw6set",
+      "id": "rss-qbitai-lquldy",
       "type": "news",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "url": "https://www.qbitai.com/2026/12/515669.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T05:18:55.000Z",
-      "summaryHint": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "publishedAt": "2026-12-07T04:55:49.000Z",
+      "summaryHint": "模型、数据、训练框架都开源了",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-nj3phq",
+      "id": "rss-qbitai-hyhm8e",
       "type": "news",
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T05:16:43.000Z",
-      "summaryHint": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "publishedAt": "2026-12-07T03:48:56.000Z",
+      "summaryHint": "大规模回环DiT视频生成模型即将发布",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-sp5wcu",
+      "id": "rss-qbitai-q2p8fp",
       "type": "news",
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "url": "https://www.qbitai.com/2026/12/515631.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-05T05:13:53.000Z",
-      "summaryHint": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "publishedAt": "2026-12-07T03:47:18.000Z",
+      "summaryHint": "千禧年七大难题在ShoaI开启全网直播",
       "tags": [
         "china",
         "funding"
@@ -318,13 +304,27 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-1npfjc",
+      "id": "rss-google_news_cn_36kr_deals-7a4s3a",
       "type": "news",
-      "title": "警惕OpenAI：AI产业下一个潜在的“大雷”风险预警 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0b1Ridk5JTWJIcHV2bV9MSVN1S3lHV1BkQ1lCRlBwUWlUUXlyNFZBUjhlOGNkNXhZUHdBYkhHTnFsNzhQaEpNdnJHeUhVbkdOOGhN?oc=5",
+      "title": "警惕OpenAI，成为AI产业下一个“大雷” - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IMG9WdERQem1wc2FlTy02VHlGR0U1YmlZTGgxZmFYdXJxSm56dkFKa3ZEUUgwbXZweWR3RTBkMmtuRFUxNk82NXpYb1Q4Zw?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-02T20:46:00.000Z",
-      "summaryHint": "警惕OpenAI：AI产业下一个潜在的“大雷”风险预警 &nbsp;&nbsp; 36氪",
+      "summaryHint": "警惕OpenAI，成为AI产业下一个“大雷” &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-b8iru2",
+      "type": "news",
+      "title": "字节AI模型卖出白菜价 这家公司估值突破210亿 - eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFZnRGVlh2NS0tUDRoM2tDQl9oQ2tkQmQ1dDY1NEg2WXF1Vk5OMlFUaThtaWZ4QU1wWEgzZm40Sko4Z3M4eVllOGNEYnNDN0hJTW5B?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-01T19:32:00.000Z",
+      "summaryHint": "字节AI模型卖出白菜价 这家公司估值突破210亿 &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
