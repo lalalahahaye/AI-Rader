@@ -1,7 +1,103 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T19:39:29.799Z",
+  "updatedAt": "2026-12-08T18:32:01.485Z",
   "items": [
+    {
+      "id": "rss-google_news_cn_36kr_deals-qbznow",
+      "type": "funding",
+      "title": "AI解决工厂出海获客难，即搜科技寻求种子轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qZHY4RGNnS0VXZU1qeUszT2NyYVpNNkpNVGFBN0R4WmZETzk4YWNzVWg5bDFJVGk3SmFpc1NQbFFmQk5NZE9vZF9oV0ZxblpT?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-08T11:00:34.000Z",
+      "summaryHint": "AI解决工厂出海获客难，即搜科技寻求种子轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "种子轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-zdtxqb",
+      "type": "funding",
+      "title": "打造拼多多版张雪峰 这家教育公司成功斩获2000万融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93ajZPZUZIZkxJenVaMUpPVEZ3TWRzQVBWcVZBNlk1VTBfbUxLNHE3Z1lqQmRJV3dFMGF3YU5JUXVQNHM4ZFRCRVQwWEQyMkVFX0Rv?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-07T20:42:00.000Z",
+      "summaryHint": "打造拼多多版张雪峰 这家教育公司成功斩获2000万融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "2000万"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-9c2dob",
+      "type": "funding",
+      "title": "昂心生物获数千万美元累计融资 与翰森制药达成最高3.17亿元合作｜36氪首发 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQX2ZTRUNNM3c4YnZlRUd1ZFhrZGU1cjMta2ZyZDcxZlNIVTFEMzVlRWtUYnYwVnU0aTYxNkFiYlRnUk02M0pJdm5WSm80d0xFZ2N3?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-07T13:08:00.000Z",
+      "summaryHint": "昂心生物获数千万美元累计融资 与翰森制药达成最高3.17亿元合作｜36氪首发 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "3.17亿元"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-tiu4n1",
+      "type": "funding",
+      "title": "十人科技投行、200亿元融资交易，如何完成？ - 36氪",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qUUNWZXpEbXlKZDBlU2YzWGdtMU5saWRSYzNPZWdaaTV1M2ZNMlFqODU2cUhkZ1NXSTRlM3gtY09fVmVxUXZJeUJBM3U0Zw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-07T10:43:00.000Z",
+      "summaryHint": "十人科技投行、200亿元融资交易，如何完成？ &nbsp;&nbsp; 36氪",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "200亿元"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-2qs08r",
+      "type": "funding",
+      "title": "AI破解工程获客与从业困境 智气库启动天使轮融资寻求合作 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EV25teDd0c0R5cmJVNGFwdDdzTkNfeWpxQmFoOFhvVGpjRjk1MXBEV2E2R3VXZ3ZEeGh1aW9iMWEyNFlHaFhoRHk4MUhGNldsSTB3?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-07T10:11:00.000Z",
+      "summaryHint": "AI破解工程获客与从业困境 智气库启动天使轮融资寻求合作 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-ohwrse",
+      "type": "funding",
+      "title": "融资666亿，英伟达OpenAI，投了马斯克劲敌 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMN2RBOFZoeUhYd0x5RURKZzRqN09vTnB3NkRmbmpwMjZQQnZiRkxaMmV5bnliWjJWOFpDbVlQUEZDaGRWN3NJZUg1ajlnUQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-07T10:07:00.000Z",
+      "summaryHint": "融资666亿，英伟达OpenAI，投了马斯克劲敌 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "666亿"
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-b7z3yh",
       "type": "funding",
@@ -35,22 +131,6 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-27oqqe",
-      "type": "funding",
-      "title": "AI破局人岗错配痛点，元缘启动天使轮融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82SHFnM3JKNjE4aUl0elBrWlVFd01ZdldobVRwNUg0b0RBQzl0QmUtMFlNSUU3d203WDhUREtZOFMyM3dmSmtpdDF6SEdiZE5l?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-06T07:25:42.000Z",
-      "summaryHint": "AI破局人岗错配痛点，元缘启动天使轮融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-xmw9ta",
       "type": "funding",
       "title": "途伴完成2千万天使轮融资 专注大学生成长就业AI模型引领教育创新 - 36Kr",
@@ -66,21 +146,6 @@
       ],
       "round": "天使轮",
       "amount": "2千万"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-3f1yxh",
-      "type": "funding",
-      "title": "11月投融资：食品饮料缺席，资本开始押注“个人创造力” - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rN2xDSFd3d2tGRThJYnZQOWEyQVRuZDZ2UFpxcWNsNFpOcTRQbzRxU2psTHpGOXd0VGpUQWJ1NWtZM0gwWFZ0TnhzSEl6U1px?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-04T08:37:52.000Z",
-      "summaryHint": "11月投融资：食品饮料缺席，资本开始押注“个人创造力” &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
     },
     {
       "id": "rss-google_news_cn_36kr_deals-cqamev",
@@ -114,176 +179,143 @@
       "amount": "200亿"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-s5arp8",
-      "type": "funding",
-      "title": "AI破解中小企业获客难题 客来平台正式启动天使轮融资 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxQk4zVWQtN01TeGY2U2NvRFd6NElwVDFOOVVHaklWYVhfMUdZRnZkaEkwbWk2TUhSYk1XVmV1QU9YXzVnZzdNUW1aenhFOExRdzF3?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-02T17:56:00.000Z",
-      "summaryHint": "AI破解中小企业获客难题 客来平台正式启动天使轮融资 &nbsp;&nbsp; 36氪",
+      "id": "rss-qbitai-djkms4",
+      "type": "news",
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-08T15:42:49.000Z",
+      "summaryHint": "把中国智算实战经验带向全球",
       "tags": [
         "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-techcrunch_ai-ctzck1",
+      "type": "news",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "techcrunch_ai",
+      "publishedAt": "2026-12-08T15:41:08.000Z",
+      "summaryHint": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "tags": [
         "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-8d475t",
-      "type": "funding",
-      "title": "「NOWWA挪瓦咖啡」完成近亿元新一轮融资，现磨咖啡卖到3.9元｜独家 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xclA5U1ZldHVad1JRYUZGdmlKVnlwNVlJcm5IWF91TjZKMVd0bm4zZVpJb0R1U3pVVjM5UzFTUWtFWC1LbHEtaWFMTW9Xdw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-02T09:09:00.000Z",
-      "summaryHint": "「NOWWA挪瓦咖啡」完成近亿元新一轮融资，现磨咖啡卖到3.9元｜独家 &nbsp;&nbsp; 36氪",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "us"
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-os4cjq",
-      "type": "funding",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QZ3RsY0RPbEU2RlU3Zk5OSU9kOVAteDBDb1VLVWxhR3VDZFpoU254dXZOTWNHWVpDTHo1azRtUGFYV0tSTEk5ekVsY2E2QQ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-01T10:59:00.000Z",
-      "summaryHint": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-qbitai-kzt2wu",
+      "id": "rss-qbitai-fc6b9r",
       "type": "news",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T10:21:18.000Z",
-      "summaryHint": "20万用户验证、覆盖29省招录库",
+      "publishedAt": "2026-12-08T15:31:18.000Z",
+      "summaryHint": "站到人与AI第一次交换意图的入口",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-mvzkhm",
+      "id": "rss-qbitai-6vdej1",
       "type": "news",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T09:22:45.000Z",
-      "summaryHint": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "publishedAt": "2026-12-08T10:33:26.000Z",
+      "summaryHint": "就在明天，不见不散！",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-3mw0f8",
+      "id": "rss-qbitai-8r44he",
       "type": "news",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T08:03:39.000Z",
-      "summaryHint": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "publishedAt": "2026-12-08T08:12:21.000Z",
+      "summaryHint": "守护从终端到边缘的核心数据资产",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-bijw70",
+      "id": "rss-qbitai-k4zkef",
       "type": "news",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T07:47:59.000Z",
-      "summaryHint": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "publishedAt": "2026-12-08T05:59:40.000Z",
+      "summaryHint": "87美元搓出复杂3D大作",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-2qx8mi",
+      "id": "rss-qbitai-89pr99",
       "type": "news",
-      "title": "就在周三！MEET2027就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T07:26:50.000Z",
-      "summaryHint": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+      "publishedAt": "2026-12-08T02:58:28.000Z",
+      "summaryHint": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-x1t1uy",
+      "id": "rss-qbitai-xvnco0",
       "type": "news",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T07:21:56.000Z",
-      "summaryHint": "还有福利可以领取",
+      "publishedAt": "2026-12-08T02:51:50.000Z",
+      "summaryHint": "45秒直出、70个全模态参考",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-kvk4xi",
+      "id": "rss-qbitai-wgihhf",
       "type": "news",
-      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "url": "https://www.qbitai.com/2026/12/515687.html",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T06:21:22.000Z",
-      "summaryHint": "奥特曼：我根本没派活",
+      "publishedAt": "2026-12-08T02:50:12.000Z",
+      "summaryHint": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-lquldy",
+      "id": "rss-qbitai-hs479e",
       "type": "news",
-      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+      "url": "https://www.qbitai.com/2026/12/515904.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T04:55:49.000Z",
-      "summaryHint": "模型、数据、训练框架都开源了",
+      "publishedAt": "2026-12-08T02:39:47.000Z",
+      "summaryHint": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-hyhm8e",
+      "id": "rss-qbitai-imxprt",
       "type": "news",
-      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
-      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+      "url": "https://www.qbitai.com/2026/12/515899.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-07T03:48:56.000Z",
-      "summaryHint": "大规模回环DiT视频生成模型即将发布",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-q2p8fp",
-      "type": "news",
-      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
-      "url": "https://www.qbitai.com/2026/12/515631.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-07T03:47:18.000Z",
-      "summaryHint": "千禧年七大难题在ShoaI开启全网直播",
+      "publishedAt": "2026-12-08T02:34:04.000Z",
+      "summaryHint": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
       "tags": [
         "china",
         "funding"
@@ -311,20 +343,6 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-02T20:46:00.000Z",
       "summaryHint": "警惕OpenAI，成为AI产业下一个“大雷” &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-b8iru2",
-      "type": "news",
-      "title": "字节AI模型卖出白菜价 这家公司估值突破210亿 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFZnRGVlh2NS0tUDRoM2tDQl9oQ2tkQmQ1dDY1NEg2WXF1Vk5OMlFUaThtaWZ4QU1wWEgzZm40Sko4Z3M4eVllOGNEYnNDN0hJTW5B?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-01T19:32:00.000Z",
-      "summaryHint": "字节AI模型卖出白菜价 这家公司估值突破210亿 &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
