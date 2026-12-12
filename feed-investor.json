@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:34:34.697Z",
+  "updatedAt": "2026-12-12T22:15:01.766Z",
   "items": [
     {
       "id": "rss-google_news_cn_36kr_deals-crf6cg",
@@ -19,20 +19,20 @@
       "round": "Pre-A"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-1y6680",
+      "id": "rss-google_news_cn_36kr_deals-p4x70r",
       "type": "funding",
-      "title": "AI重构消费品牌内容分发赛道 融恒完成种子轮融资 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCbzBLQ0ZFWTdhOXJXREw0SUoyc0RxRHpDUDVodWN1TmNaMDJ1eF9iQmh0bTdabi1zU0ZqTjRpREpQcnI5OTNvdmd6TFlIZnBQXzhR?oc=5",
+      "title": "芯生视界完成数亿元天使轮融资，从“神经显卡”到人类智能的终极形态——星连被投动态-36氪 - www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uY19VUkdZQmJhd3hkS29hWWs1eHFfbVdMYy15RnR3WTRfUVVfRXlLVU43dHNUMHk2S1lMRTl4SjhQbGQzZ3hEb3JpaHVUUUdR?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-10T10:22:00.000Z",
-      "summaryHint": "AI重构消费品牌内容分发赛道 融恒完成种子轮融资 &nbsp;&nbsp; eu.36kr.com",
+      "publishedAt": "2026-12-11T07:49:59.000Z",
+      "summaryHint": "芯生视界完成数亿元天使轮融资，从“神经显卡”到人类智能的终极形态——星连被投动态-36氪 &nbsp;&nbsp; www.36kr.com",
       "tags": [
         "china",
         "funding",
         "deal_rss",
         "deal_signal"
       ],
-      "round": "种子轮"
+      "round": "天使轮"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-so7p58",
@@ -113,22 +113,6 @@
       "round": "种子轮"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-zdtxqb",
-      "type": "funding",
-      "title": "打造拼多多版张雪峰 这家教育公司成功斩获2000万融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93ajZPZUZIZkxJenVaMUpPVEZ3TWRzQVBWcVZBNlk1VTBfbUxLNHE3Z1lqQmRJV3dFMGF3YU5JUXVQNHM4ZFRCRVQwWEQyMkVFX0Rv?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-07T20:42:00.000Z",
-      "summaryHint": "打造拼多多版张雪峰 这家教育公司成功斩获2000万融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "2000万"
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-2qs08r",
       "type": "funding",
       "title": "AI破解工程获客与从业困境 智气库启动天使轮融资寻求合作 - 36Kr",
@@ -162,36 +146,56 @@
       "amount": "1亿"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-vspr67",
-      "type": "funding",
-      "title": "用AI赋予日常物品人格 弥拉弥卡开启融资探索 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ENTBpamZ4cERUUXl3dkN4Yk1YcEJwSXcwLXlSZ19pQWsycVlwR3Y0eUVDYVNQMnN2MklyZW9VN0w4dDVOak1oaUNkcDQzdlRxQ3lj?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-05T20:22:00.000Z",
-      "summaryHint": "用AI赋予日常物品人格 弥拉弥卡开启融资探索 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-t7izl6",
+      "type": "news",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-12T06:51:10.000Z",
+      "summaryHint": "纯代码Coding出有声视频",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "funding"
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-xmw9ta",
-      "type": "funding",
-      "title": "途伴完成2千万天使轮融资 专注大学生成长就业AI模型引领教育创新 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1sazl4N29rODhPUVp5RXVqLWwweHlSc3F4T3Nfb29CVlU0TmI0VUpuSVpMRUFQYjBwcVVZUnhwU0FGQ3h0QVdiOTE5Q2pjdHJETFVV?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-05T15:19:00.000Z",
-      "summaryHint": "途伴完成2千万天使轮融资 专注大学生成长就业AI模型引领教育创新 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-fh7y5j",
+      "type": "news",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-12T04:21:43.000Z",
+      "summaryHint": "机器人必须及时应对变化",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮",
-      "amount": "2千万"
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-1qwwpw",
+      "type": "news",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-12T02:52:20.000Z",
+      "summaryHint": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-5l1m16",
+      "type": "news",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-12T02:40:24.000Z",
+      "summaryHint": "把自家生态整闭环了…",
+      "tags": [
+        "china",
+        "funding"
+      ]
     },
     {
       "id": "rss-qbitai-bxmek1",
@@ -286,55 +290,17 @@
       ]
     },
     {
-      "id": "rss-qbitai-tt6asn",
+      "id": "rss-google_news_cn_36kr_deals-alv0qc",
       "type": "news",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-11T02:50:22.000Z",
-      "summaryHint": "接入1.5万插件",
+      "title": "梁文锋，今年最强VC - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05Y25tNnY4MVUtbTYzWTBoRHQ4eko2aGRZaTkwc0ItOGFKM3o0MlJobkZFZzBYd2hQMlFFZmtDd21CUi1pazdaOU15Qy1LQQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-09T11:55:00.000Z",
+      "summaryHint": "梁文锋，今年最强VC &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-d8lizu",
-      "type": "news",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-11T02:35:21.000Z",
-      "summaryHint": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-fnld4j",
-      "type": "news",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "url": "https://www.qbitai.com/2026/12/516470.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-11T01:44:17.000Z",
-      "summaryHint": "全系标配3颗激光雷达+英伟达Thor",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-cr3yj5",
-      "type": "news",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516452.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-11T01:35:42.000Z",
-      "summaryHint": "通用智能正在从屏幕走向物理世界",
-      "tags": [
-        "china",
-        "funding"
+        "funding",
+        "deal_rss"
       ]
     }
   ]
