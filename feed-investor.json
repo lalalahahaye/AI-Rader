@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:22:24.070Z",
+  "updatedAt": "2026-12-16T17:17:15.847Z",
   "items": [
-    {
-      "id": "rss-google_news_cn_36kr_deals-6c5trf",
-      "type": "funding",
-      "title": "高盛料登顶美国股权融资承销榜 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZQ3FLMjNYU185ZlRfNU5xUGtHZWlhOUlFYk5NZXlBQjB6dUJTOC1fMUF3c0hqZVNxbHl2UFM5RFFNbUY4VUVqTHVxMlJXR2tlNjZCWDZMX1I?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-16T00:07:54.000Z",
-      "summaryHint": "高盛料登顶美国股权融资承销榜 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
     {
       "id": "rss-qbitai-drz095",
       "type": "funding",
@@ -29,188 +14,6 @@
         "china",
         "funding",
         "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-5k5mag",
-      "type": "funding",
-      "title": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdVA2MDlrc0lFZEtrNTFCelk4SXVnc25PX0Jyb25WMW1leWg5cDRkMGlQV3JuTW05dnB2eTZWU3ZkbHVXZENWeVZHNmtZYTF3ZEw0?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T20:19:00.000Z",
-      "summaryHint": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-5i8od1",
-      "type": "funding",
-      "title": "融资2000万美元 她致力于教会AI打造「有品味」的智能内容体验 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIX1NlU3ZxVGdxN29aVWhlOVpwMmVoUzMzM1NMc3pLNE9BcERTR09GOG8xYW9LQVMxcHRCSHlnZDZtb3BhcHRWRjBsNkt1VFJ3Yl9z?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T17:44:00.000Z",
-      "summaryHint": "融资2000万美元 她致力于教会AI打造「有品味」的智能内容体验 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "2000万"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-qcoax3",
-      "type": "funding",
-      "title": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcC1JWlNfMHc1cmhyYVJlQWFxNnBZM3JnOFlVWERSdG1wWXJfVkcydkVFYk5CMGtIOHUyaFg1NmJhYVpNV25GNjZPN3haLTBvSHZr?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T16:32:00.000Z",
-      "summaryHint": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-6gqne7",
-      "type": "funding",
-      "title": "中金研究院：今年7月后，机器人行业融资变冷，2027面临三大可能-36氪 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mSmJSZE81T0s4T0I5S01EU2hqLXhjX0VLa2JNUU1DdTRIaFNUQ0R3SGRuZjZ1dlQ1WDVSOWZwVUdyZHRJcF8yLXotNXE1ZEpf?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T09:08:23.000Z",
-      "summaryHint": "中金研究院：今年7月后，机器人行业融资变冷，2027面临三大可能-36氪 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-cmdkvx",
-      "type": "funding",
-      "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 - 36kr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VVThDdEZXZkozSUYzbjFoRC1oMm9sVVpoZ0FMdlNuclZoRjZ1a0xiUEdLR3FjdFN3czJoX04tOUhEYlNpQjNxRUs4RG42Z0tjQVdacmJtc0E?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T08:20:00.000Z",
-      "summaryHint": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 &nbsp;&nbsp; 36kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-g49z3r",
-      "type": "funding",
-      "title": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍-36氪 - 36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55OEFvWkxlTzFKQ1lBdEdybWt3TUJGMXlMUm5uUzVZbkRFN1NUZ3J2VU0tTUk0dkRZVW5XLUNkcDVKV2VsVDM1aV9iT1NxTVRGSlN1SUZyRGFlZTNNYWdBRg?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T00:51:15.000Z",
-      "summaryHint": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍-36氪 &nbsp;&nbsp; 36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "2320亿"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-hmm1y7",
-      "type": "funding",
-      "title": "AI 重构抗体药研发，同源康生物完成超亿元融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04dk1Hdk9oZk9ydi1ISlI4QzVpUnkzQ1h3TDF6a1ZRTDFWcEJQOTlodEcxU05yWkY5MGJncDhGNGZHbkpmMnZENFAzMW5qVm9VSUpV?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-13T18:40:00.000Z",
-      "summaryHint": "AI 重构抗体药研发，同源康生物完成超亿元融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-bvo1rb",
-      "type": "funding",
-      "title": "融资三轮的AI明星公司被曝收入造假后停业，行业泡沫引热议 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNmlsUHg4TTlYM2FiZlpQRWFuRV9jRVk5RUZJQWJfY2ItVlU0X3RGeUxmZzlWRFJNc2xvWFpzX2hfemQyQXllR0lBdmZjTkhsdTJJ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-12T16:12:00.000Z",
-      "summaryHint": "融资三轮的AI明星公司被曝收入造假后停业，行业泡沫引热议 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-crf6cg",
-      "type": "funding",
-      "title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型 AI Infra - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QQWR4SkU1cFJfXzFsUG9BVVlHbDBDSHVtakREV3FhRUFVMEdUd3JFSk56cDJDckJDdWdJa1lWeWJ0Qkl6d0NtTDllcC1HZw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-10T16:09:00.000Z",
-      "summaryHint": "驭算智能完成数千万元Pre-A轮融资，押注世界模型 AI Infra &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "Pre-A"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-mowjz1",
-      "type": "funding",
-      "title": "装库科技完成B轮融资 AI设计打通空间需求与数字化供应链全链路 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BM3g1cXhQbXViRkY0bExFNjViYTk0b2JIZXliR3FfcHI5NmYyZHczSzllQ096VkQxa1lRYWZ5N0hvRzJuNUZCNVhxeW0zZ1VjTFBn?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-09T17:23:00.000Z",
-      "summaryHint": "装库科技完成B轮融资 AI设计打通空间需求与数字化供应链全链路 &nbsp;&nbsp; eu.36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "B轮融资"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-4hk9ln",
-      "type": "news",
-      "title": "英伟达市值，蒸发2.9万亿 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SWklYWUVzVktTZ21oUUU4N2JmVHVIVVdaZGFKUkowT1JjN0xYaG1Gb2xWWmdOS2xFS3J2UUZkeGVVM3NCb091Q0ZwdDd4dw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-16T01:41:45.000Z",
-      "summaryHint": "英伟达市值，蒸发2.9万亿 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-techcrunch_ai-6g6y4y",
-      "type": "news",
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "techcrunch_ai",
-      "publishedAt": "2026-12-15T20:28:45.000Z",
-      "summaryHint": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "tags": [
-        "funding",
-        "us"
       ]
     },
     {
@@ -250,20 +53,6 @@
       "tags": [
         "china",
         "funding"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-xbs5mp",
-      "type": "news",
-      "title": "7款AI管家，谁能推倒互联网的围墙？ - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3VW5MMkRmLXZoQndwbVRjYVhNZUV1dXMxdnZDVXVBeWd6bW0tdVYtbkhGRHVXVXVsLUlPTEVYRzhfMDR4emNHZVN0LWtyZTc0?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-15T09:42:00.000Z",
-      "summaryHint": "7款AI管家，谁能推倒互联网的围墙？ &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
       ]
     },
     {
@@ -341,20 +130,6 @@
       "tags": [
         "china",
         "funding"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-b7zaqt",
-      "type": "news",
-      "title": "2026年，一批音乐人开始给AI打工-36氪 - 36kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3eTNvUWNiZ1lqVmRPckpBZFdEUWdsM0YxNmFSZ2dCN21TZ09zVTB4YWFoc01KUDVWQzFhcjZRdmhGM0JaTm1wTGZPb0M4STFP?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T20:06:00.000Z",
-      "summaryHint": "2026年，一批音乐人开始给AI打工-36氪 &nbsp;&nbsp; 36kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
       ]
     }
   ]
