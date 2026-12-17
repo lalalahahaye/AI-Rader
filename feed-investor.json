@@ -1,135 +1,389 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:17:15.847Z",
+  "updatedAt": "2026-12-17T13:10:28.188Z",
   "items": [
     {
-      "id": "rss-qbitai-drz095",
+      "id": "rss-google_news_cn_36kr_deals-s7ug0z",
       "type": "funding",
-      "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
-      "url": "https://www.qbitai.com/2026/12/517316.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-15T07:36:40.000Z",
-      "summaryHint": "刚官宣超亿元融资就交卷",
+      "title": "测算显示AI芯片行业97%收入来自循环融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GNGcwckVJb09zczg1MURDT3g3QkZqTlFJeVo2LWdUZkw0TzRhZHlrUDl0OFRrV0V2dDRBVEVTMU5hYUZzYlZQZ2I5UnhTR2t0Q05MaDJXbEhQLWoteXc?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-17T06:56:26.000Z",
+      "summaryHint": "测算显示AI芯片行业97%收入来自循环融资 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
+        "deal_rss",
         "deal_signal"
       ]
     },
     {
-      "id": "rss-qbitai-tbzbfy",
+      "id": "rss-google_news_cn_36kr_deals-osu31u",
+      "type": "funding",
+      "title": "清智创游AI交互内容MCN机构 天使轮融资项目招募 - eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rRGZIUXJscHl1THdiMkd4X1pvWXJHLU9SS2hIOUF4WERyOVFXemlkTEdXUndfU0RTa2tjOUllZU1WTEIycUxkSHZvYWxkVGxVZ05V?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-16T18:05:00.000Z",
+      "summaryHint": "清智创游AI交互内容MCN机构 天使轮融资项目招募 &nbsp;&nbsp; eu.36kr.com",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-r3604k",
+      "type": "funding",
+      "title": "Anthropic豪掷170亿美元采购英伟达芯片 巨额融资加码AI算力布局 - eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CdjVWOHA1S2E2dTJQSjFHRHpfOEJKOVlSbmt0NEl6MVU4MWVWMGFYZGhxTGp0YnlQXzhyOXMzUkxfQm9OdUxPaUhxUWNOX3pTeFh3?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-16T11:24:00.000Z",
+      "summaryHint": "Anthropic豪掷170亿美元采购英伟达芯片 巨额融资加码AI算力布局 &nbsp;&nbsp; eu.36kr.com",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "170亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-rja1em",
+      "type": "funding",
+      "title": "DELTIC AI完成数千万元融资，清华系团队打造企业安全与主权模型基础设施 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSLTlRd3Q0TlRUMVhRaXlzX0J5eFRyRHBtV1QwRjhMcTNwOTdyYXF0X3NTUEY5YmFTdVQtbkxqNlV0U09BSks4RjhSVjJadl84azJB?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-15T16:38:00.000Z",
+      "summaryHint": "DELTIC AI完成数千万元融资，清华系团队打造企业安全与主权模型基础设施 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-ghaph5",
+      "type": "funding",
+      "title": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fekN2U0ExV2NiN3BKaFhMZjhFUjJBQU5lVWhPdVJBVXRaZzIxbDBGZ3lDRTdYX2RWNVpPTERZWkVrZHZzN2ZITnBlZDVSYVVYLXl6MTdqQ3o?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-15T15:34:00.000Z",
+      "summaryHint": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-yfy07u",
+      "type": "funding",
+      "title": "NovaLook AI衣橱盘活平台启动天使轮融资 用AI技术激活真实个人衣橱价值 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbUFBQWxtTkxzdGZxd2ZJdDBBdHdxcHhhbUJtS1JRNWV0WDJ4MDJQMnRHeVdMTFZWdU42ZXZBSzFfbWJPWkZOcjdMNU5Jb21FeVdv?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-15T11:21:00.000Z",
+      "summaryHint": "NovaLook AI衣橱盘活平台启动天使轮融资 用AI技术激活真实个人衣橱价值 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-5k5mag",
+      "type": "funding",
+      "title": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdVA2MDlrc0lFZEtrNTFCelk4SXVnc25PX0Jyb25WMW1leWg5cDRkMGlQV3JuTW05dnB2eTZWU3ZkbHVXZENWeVZHNmtZYTF3ZEw0?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T20:19:00.000Z",
+      "summaryHint": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-rizufe",
+      "type": "funding",
+      "title": "融资2000万美元，她想教会AI什么叫「有品味」-36氪 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RWEJKbEJvYnp3STFfNmlaM0ZGb2dEYWd5NnNDaUVXMjB3R25FYTVPMEVGdFhEcXVlNS1XSXVFa19XQjRfcGxwSWszckpUYUd1?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T17:44:00.000Z",
+      "summaryHint": "融资2000万美元，她想教会AI什么叫「有品味」-36氪 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "2000万"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-qcoax3",
+      "type": "funding",
+      "title": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcC1JWlNfMHc1cmhyYVJlQWFxNnBZM3JnOFlVWERSdG1wWXJfVkcydkVFYk5CMGtIOHUyaFg1NmJhYVpNV25GNjZPN3haLTBvSHZr?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T16:32:00.000Z",
+      "summaryHint": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-fq1936",
+      "type": "funding",
+      "title": "AI 重构抗体药研发，同源康生物完成超亿元融资-36氪 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FdGZBWG1iTnZDbVFqYnRDZk9hdXN3QkxYN3JNazFMX2Z2Zmp2RlBILTljUExpZEZaM01kT1E3aUFMc19jaHR4NERnbHJNcXBj?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T10:44:15.000Z",
+      "summaryHint": "AI 重构抗体药研发，同源康生物完成超亿元融资-36氪 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-cmdkvx",
+      "type": "funding",
+      "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 - 36kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VVThDdEZXZkozSUYzbjFoRC1oMm9sVVpoZ0FMdlNuclZoRjZ1a0xiUEdLR3FjdFN3czJoX04tOUhEYlNpQjNxRUs4RG42Z0tjQVdacmJtc0E?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T08:20:00.000Z",
+      "summaryHint": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 &nbsp;&nbsp; 36kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-g49z3r",
+      "type": "funding",
+      "title": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍-36氪 - 36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55OEFvWkxlTzFKQ1lBdEdybWt3TUJGMXlMUm5uUzVZbkRFN1NUZ3J2VU0tTUk0dkRZVW5XLUNkcDVKV2VsVDM1aV9iT1NxTVRGSlN1SUZyRGFlZTNNYWdBRg?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T00:51:15.000Z",
+      "summaryHint": "AI芯片担保融资规模达2320亿美元，小摩预计到2031年需求将达数据中心融资的四倍-36氪 &nbsp;&nbsp; 36kr.com",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "2320亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-bvo1rb",
+      "type": "funding",
+      "title": "融资三轮的AI明星公司被曝收入造假后停业，行业泡沫引热议 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNmlsUHg4TTlYM2FiZlpQRWFuRV9jRVk5RUZJQWJfY2ItVlU0X3RGeUxmZzlWRFJNc2xvWFpzX2hfemQyQXllR0lBdmZjTkhsdTJJ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-12T16:12:00.000Z",
+      "summaryHint": "融资三轮的AI明星公司被曝收入造假后停业，行业泡沫引热议 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-qbitai-vxef0i",
       "type": "news",
-      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
-      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T13:06:02.000Z",
-      "summaryHint": "商汤SenseNova 6.9 Flash",
+      "publishedAt": "2026-12-17T11:50:19.000Z",
+      "summaryHint": "跨本体跨任务零样本泛化",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-bc4gb2",
+      "id": "rss-qbitai-s51fuy",
       "type": "news",
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
-      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T11:05:05.000Z",
-      "summaryHint": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+      "publishedAt": "2026-12-17T11:48:44.000Z",
+      "summaryHint": "24小时AI自主科研系统，完全开源",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-oldvci",
+      "id": "rss-qbitai-ofczo",
       "type": "news",
-      "title": "国产超节点，“旗舰”来了！",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T10:59:50.000Z",
-      "summaryHint": "单柜192卡全互连",
+      "publishedAt": "2026-12-17T10:54:26.000Z",
+      "summaryHint": "国产算力生态迎来新变量",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-vaaa0e",
+      "id": "rss-qbitai-ipwq4s",
       "type": "news",
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T09:41:45.000Z",
-      "summaryHint": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+      "publishedAt": "2026-12-17T10:00:11.000Z",
+      "summaryHint": "威云创达以空间智能与异构算力底座支撑物理AI落地",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-1dtn71",
+      "id": "rss-qbitai-fvmzrm",
       "type": "news",
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "title": "AIROB消费级四足机器人Brio首次公开亮相",
+      "url": "https://www.qbitai.com/2026/12/517780.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T08:49:21.000Z",
+      "publishedAt": "2026-12-17T09:49:46.000Z",
+      "summaryHint": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-rwch9x",
+      "id": "rss-qbitai-b3xgph",
       "type": "news",
-      "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
-      "url": "https://www.qbitai.com/2026/12/517336.html",
+      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+      "url": "https://www.qbitai.com/2026/12/517765.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T08:30:13.000Z",
-      "summaryHint": "真机闭环决策迈入亚秒级",
+      "publishedAt": "2026-12-17T09:34:39.000Z",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-1dgwd3",
+      "id": "rss-qbitai-5irs30",
       "type": "news",
-      "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
-      "url": "https://www.qbitai.com/2026/12/517305.html",
+      "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+      "url": "https://www.qbitai.com/2026/12/517698.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T05:58:57.000Z",
-      "summaryHint": "给出AI走出手机的新方向",
+      "publishedAt": "2026-12-17T07:50:00.000Z",
+      "summaryHint": "亚马逊云科技提出「纵深信任」",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-tx9vth",
+      "id": "rss-qbitai-35jo41",
       "type": "news",
-      "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
-      "url": "https://www.qbitai.com/2026/12/517293.html",
+      "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+      "url": "https://www.qbitai.com/2026/12/517693.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T04:17:01.000Z",
-      "summaryHint": "Param3DBench：面向编程智能体的参数化三维资产评测体系",
+      "publishedAt": "2026-12-17T06:04:03.000Z",
+      "summaryHint": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-e3wyum",
+      "id": "rss-qbitai-9mo4j8",
       "type": "news",
-      "title": "AI视频年终战可灵扔了个王炸！一个Preview干到SOTA，45秒一镜到底，高难度打斗戏全拿捏",
-      "url": "https://www.qbitai.com/2026/12/517263.html",
+      "title": "覆盖 2.5 亿+真实源码，AnySearch 全面升级代码搜索能力",
+      "url": "https://www.qbitai.com/2026/12/517687.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-15T01:58:15.000Z",
-      "summaryHint": "AI动作戏迈入专业影视级",
+      "publishedAt": "2026-12-17T05:39:59.000Z",
+      "summaryHint": "AI 搜索产品 AnySearch 宣布代码搜索能力全面升级",
       "tags": [
         "china",
         "funding"
+      ]
+    },
+    {
+      "id": "rss-techcrunch_ai-5mhof9",
+      "type": "news",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "techcrunch_ai",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summaryHint": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "tags": [
+        "funding",
+        "us"
+      ]
+    },
+    {
+      "id": "rss-qbitai-p95njn",
+      "type": "news",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-17T03:24:00.000Z",
+      "summaryHint": "内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "hn-alg-50922709",
+      "type": "news",
+      "title": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
+      "url": "https://pocketmodels.riskgaming.com/welcome",
+      "source": "hacker_news_algolia",
+      "publishedAt": "2026-12-16T17:25:37.000Z",
+      "summaryHint": "HN points 7",
+      "tags": [
+        "generative",
+        "us"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_deals-9262he",
+      "type": "news",
+      "title": "科创板 - chinastarmarket.cn",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnbFJJaUdXQmR6VlR2S1EtODFiVlk5R3YwZ25LSmtLVXg5NTd3a0tIYXM5WFZ4Wm9wT0VGeE1HYjVnUzdPOTFoZTZnZUh0NHBRLWlOR1dwNEk?oc=5",
+      "source": "google_news_cn_deals",
+      "publishedAt": "2026-12-15T09:25:35.000Z",
+      "summaryHint": "科创板 &nbsp;&nbsp; chinastarmarket.cn",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-5etyus",
+      "type": "news",
+      "title": "2026年音乐人转型新趋势：为AI创作赋能开启音乐产业职业新赛道 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxWkctejlyY3R3SlVpZHJXeFdSdTFIOU9JTWluQ2JCMm5OclFGV1FsdUpFOHFLTXN1cGQzUlpHa2ZDZi1ZeE82dXFmcy16d2g3d3o0?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-14T20:06:00.000Z",
+      "summaryHint": "2026年音乐人转型新趋势：为AI创作赋能开启音乐产业职业新赛道 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
       ]
     }
   ]
