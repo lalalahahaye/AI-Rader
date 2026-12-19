@@ -1,7 +1,37 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:50:49.129Z",
+  "updatedAt": "2026-12-19T12:14:24.673Z",
   "items": [
+    {
+      "id": "rss-google_news_cn_36kr_deals-aso5dh",
+      "type": "funding",
+      "title": "从光学大模型到AI光学与光子芯片设计，光之宇成立不到一年获得近亿元融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hcTF5UC03WTRCN2xFYzRUMWVpT0d1dEJpZjA0dnR4bE1jYlkxTW1ubXUxemY5NnUtTjV5YWJfYk1aeVRnVmJ4NEdxN0w2R0tt?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-18T09:54:46.000Z",
+      "summaryHint": "从光学大模型到AI光学与光子芯片设计，光之宇成立不到一年获得近亿元融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-bxv58",
+      "type": "funding",
+      "title": "旷行科技完成A1轮融资，年内两轮累计超亿元 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16OWdwcXhRSUE2TmdOT29lS0I1ODE1Wjd1RlhHTVA0dXp6WGlrZUxqUGx3R08xVTdGOV80bVRULWpka0ROajJKYmFLN0Z3X1df?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-18T03:29:15.000Z",
+      "summaryHint": "旷行科技完成A1轮融资，年内两轮累计超亿元 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-7m630z",
       "type": "funding",
@@ -26,21 +56,6 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-17T23:58:50.000Z",
       "summaryHint": "摩根士丹利：AI融资热潮2027年或见顶 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-k1l5g9",
-      "type": "funding",
-      "title": "从光学大模型到AI光学与光子芯片设计，光之宇成立不到一年获得近亿元融资 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sT0xnYnZTU3Q2SE9BRkk5bmktYWo5VVRPeGRVYnMyS2RvZl8wRzYxRW81T2pBSl84V24tZjlxY3A1d245X3NMLV81V2xPZw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-17T17:46:00.000Z",
-      "summaryHint": "从光学大模型到AI光学与光子芯片设计，光之宇成立不到一年获得近亿元融资 &nbsp;&nbsp; 36氪",
       "tags": [
         "china",
         "funding",
@@ -205,6 +220,32 @@
       ]
     },
     {
+      "id": "rss-qbitai-4dydho",
+      "type": "news",
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-18T14:40:25.000Z",
+      "summaryHint": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-b8j5ir",
+      "type": "news",
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-18T13:33:17.000Z",
+      "summaryHint": "大Bench理论是对的",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
       "id": "rss-qbitai-vg01sd",
       "type": "news",
       "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
@@ -308,31 +349,6 @@
       ]
     },
     {
-      "id": "rss-qbitai-fvmzrm",
-      "type": "news",
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T09:49:46.000Z",
-      "summaryHint": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-b3xgph",
-      "type": "news",
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T09:34:39.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
       "id": "hn-alg-50922709",
       "type": "news",
       "title": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
@@ -353,20 +369,6 @@
       "source": "google_news_cn_deals",
       "publishedAt": "2026-12-15T09:25:35.000Z",
       "summaryHint": "科创板 &nbsp;&nbsp; chinastarmarket.cn",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-b7zaqt",
-      "type": "news",
-      "title": "2026年，一批音乐人开始给AI打工-36氪 - 36kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3eTNvUWNiZ1lqVmRPckpBZFdEUWdsM0YxNmFSZ2dCN21TZ09zVTB4YWFoc01KUDVWQzFhcjZRdmhGM0JaTm1wTGZPb0M4STFP?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T20:06:00.000Z",
-      "summaryHint": "2026年，一批音乐人开始给AI打工-36氪 &nbsp;&nbsp; 36kr",
       "tags": [
         "china",
         "funding",
