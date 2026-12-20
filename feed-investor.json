@@ -1,7 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:14:24.673Z",
+  "updatedAt": "2026-12-20T12:22:29.380Z",
   "items": [
+    {
+      "id": "rss-qbitai-lfkroo",
+      "type": "funding",
+      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T07:39:59.000Z",
+      "tags": [
+        "china",
+        "funding",
+        "deal_signal"
+      ]
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-aso5dh",
       "type": "funding",
@@ -64,13 +77,13 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-t28kag",
+      "id": "rss-google_news_cn_36kr_deals-25nlse",
       "type": "funding",
-      "title": "吴恩达再押注教育AI，Kira融资3500万美元，ARR八个月增五倍 - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE83eU1wandVNXdUN05Mb2ZTR2VsV0JFWUVKd0pPMXdHM1RRUnZsc1MzcWRob3FOMlQxeDVJMlQ2VVNfa1d3cnBuQV9uakhkdw?oc=5",
+      "title": "吴恩达重仓教育AI赛道 Kira获3500万美元融资 ARR8个月暴涨5倍 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56RE9kSVZSSFRmdmZwcWI0bllCTmczV3RaRFJlT2NmMGN6cDBVZ19NZUw5TlJaY1hJdkRGeC1NbVhhN1BHZklhZGwxNUVnQzc3Nm5j?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-17T15:23:00.000Z",
-      "summaryHint": "吴恩达再押注教育AI，Kira融资3500万美元，ARR八个月增五倍 &nbsp;&nbsp; 36氪",
+      "summaryHint": "吴恩达重仓教育AI赛道 Kira获3500万美元融资 ARR8个月暴涨5倍 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -78,21 +91,6 @@
         "deal_signal"
       ],
       "amount": "3500万"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-s7ug0z",
-      "type": "funding",
-      "title": "测算显示AI芯片行业97%收入来自循环融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GNGcwckVJb09zczg1MURDT3g3QkZqTlFJeVo2LWdUZkw0TzRhZHlrUDl0OFRrV0V2dDRBVEVTMU5hYUZzYlZQZ2I5UnhTR2t0Q05MaDJXbEhQLWoteXc?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-17T06:56:26.000Z",
-      "summaryHint": "测算显示AI芯片行业97%收入来自循环融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
     },
     {
       "id": "rss-google_news_cn_36kr_deals-osu31u",
@@ -109,6 +107,21 @@
         "deal_signal"
       ],
       "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-owydgh",
+      "type": "funding",
+      "title": "测算显示AI芯片行业97%收入来自循环融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xekhWRXQ2VUxOOWhMTEk5UkpGOW5RY1RvWmRaTzIwQ1pEbmRObndsRVM2Z1ktcGJ6WlREUUVnRkxYekR4MnpjbHB3bW1wREt0R1RaNEVncjM?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-16T14:53:00.000Z",
+      "summaryHint": "测算显示AI芯片行业97%收入来自循环融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
     },
     {
       "id": "rss-google_news_cn_36kr_deals-r3604k",
@@ -158,65 +171,68 @@
       "round": "天使轮"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-5k5mag",
-      "type": "funding",
-      "title": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFdVA2MDlrc0lFZEtrNTFCelk4SXVnc25PX0Jyb25WMW1leWg5cDRkMGlQV3JuTW05dnB2eTZWU3ZkbHVXZENWeVZHNmtZYTF3ZEw0?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T20:19:00.000Z",
-      "summaryHint": "Anthropic获33个买入评级 Nscale融资遇阻 AI资本投资风向转变 资金精准挑选优质标的 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-xx4hpq",
+      "type": "news",
+      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T15:59:08.000Z",
+      "summaryHint": "想成为死前发财的游戏界梵高。",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "funding"
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-rizufe",
-      "type": "funding",
-      "title": "融资2000万美元，她想教会AI什么叫「有品味」-36氪 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1RWEJKbEJvYnp3STFfNmlaM0ZGb2dEYWd5NnNDaUVXMjB3R25FYTVPMEVGdFhEcXVlNS1XSXVFa19XQjRfcGxwSWszckpUYUd1?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T17:44:00.000Z",
-      "summaryHint": "融资2000万美元，她想教会AI什么叫「有品味」-36氪 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-q7y96x",
+      "type": "news",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T15:56:44.000Z",
+      "summaryHint": "没拍到的东西，也能被AI猜出来了！",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "2000万"
+        "funding"
+      ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-qcoax3",
-      "type": "funding",
-      "title": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtcC1JWlNfMHc1cmhyYVJlQWFxNnBZM3JnOFlVWERSdG1wWXJfVkcydkVFYk5CMGtIOHUyaFg1NmJhYVpNV25GNjZPN3haLTBvSHZr?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T16:32:00.000Z",
-      "summaryHint": "繁星纪元AI短视频询盘系统项目 天使轮融资寻求合作 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-ilb1bi",
+      "type": "news",
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T00:48:24.000Z",
+      "summaryHint": "从预测结构到设计功能，生命科学迎来关键跃迁",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
+        "funding"
+      ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-cmdkvx",
-      "type": "funding",
-      "title": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 - 36kr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VVThDdEZXZkozSUYzbjFoRC1oMm9sVVpoZ0FMdlNuclZoRjZ1a0xiUEdLR3FjdFN3czJoX04tOUhEYlNpQjNxRUs4RG42Z0tjQVdacmJtc0E?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-14T08:20:00.000Z",
-      "summaryHint": "人工智能融资成本飙升，Anthropic罕见出手为数据中心出租方分担利息-36氪 &nbsp;&nbsp; 36kr",
+      "id": "rss-qbitai-jjea3w",
+      "type": "news",
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T00:44:48.000Z",
+      "summaryHint": "未来数学论文的价值更多体现在叙事上",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-6r6hgn",
+      "type": "news",
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-19T00:38:55.000Z",
+      "summaryHint": "编程成本暴降30%",
+      "tags": [
+        "china",
+        "funding"
       ]
     },
     {
@@ -265,84 +281,6 @@
       "source": "qbitai",
       "publishedAt": "2026-12-18T09:38:27.000Z",
       "summaryHint": "Livo要做仿生大脑。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-h8ndyj",
-      "type": "news",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T09:32:41.000Z",
-      "summaryHint": "还是算力的问题",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-1m5uy4",
-      "type": "news",
-      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-      "url": "https://www.qbitai.com/2026/12/517852.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T00:55:23.000Z",
-      "summaryHint": "还能兼容92号汽油",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-vxef0i",
-      "type": "news",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T11:50:19.000Z",
-      "summaryHint": "跨本体跨任务零样本泛化",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-s51fuy",
-      "type": "news",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T11:48:44.000Z",
-      "summaryHint": "24小时AI自主科研系统，完全开源",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ofczo",
-      "type": "news",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T10:54:26.000Z",
-      "summaryHint": "国产算力生态迎来新变量",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ipwq4s",
-      "type": "news",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-17T10:00:11.000Z",
-      "summaryHint": "威云创达以空间智能与异构算力底座支撑物理AI落地",
       "tags": [
         "china",
         "funding"
