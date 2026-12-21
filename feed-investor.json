@@ -1,17 +1,49 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:22:29.380Z",
+  "updatedAt": "2026-12-21T15:29:12.911Z",
   "items": [
     {
-      "id": "rss-qbitai-lfkroo",
+      "id": "rss-google_news_cn_36kr_deals-iaaenf",
       "type": "funding",
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T07:39:59.000Z",
+      "title": "MiMo最新传闻：罗福莉融资低于预期，雷军亲自出手加持 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1MdzlCbklnRTRfVGJ4MzNORlBKTUhqR3JmSVJ3RmhRSV91QWhjZkpBQmJuUExiQU44MnJ6M3dLNlBRY3EzNzNSZ3hyY3hidw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-20T20:09:00.000Z",
+      "summaryHint": "MiMo最新传闻：罗福莉融资低于预期，雷军亲自出手加持 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-u1kfdg",
+      "type": "funding",
+      "title": "89年人大博士，靠一颗8克的豆子融资数千万：顺为资本、金山办公出手 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9iR2J6QVZDVDF5d0JDVkwwS1dKNGlJMVU5SzE2VU1pYjJHQlpfd2l6V0ZkYThYM0o1RU9ydEtlTlhWaXlaUFA0MzFtYWRHdw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-20T08:36:00.000Z",
+      "summaryHint": "89年人大博士，靠一颗8克的豆子融资数千万：顺为资本、金山办公出手 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-d21oy1",
+      "type": "funding",
+      "title": "中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16eDc4X3lSeWFSVUZna3VYZ2RhcHpkeHFnTFRiQkIzZUl0QzFtM0hrS0dneEZEV3B2RHlpVXc2Mk96S1NhanJIMk96WFU4UQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "summaryHint": "中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
         "deal_signal"
       ]
     },
@@ -23,21 +55,6 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-18T09:54:46.000Z",
       "summaryHint": "从光学大模型到AI光学与光子芯片设计，光之宇成立不到一年获得近亿元融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-bxv58",
-      "type": "funding",
-      "title": "旷行科技完成A1轮融资，年内两轮累计超亿元 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16OWdwcXhRSUE2TmdOT29lS0I1ODE1Wjd1RlhHTVA0dXp6WGlrZUxqUGx3R08xVTdGOV80bVRULWpka0ROajJKYmFLN0Z3X1df?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-18T03:29:15.000Z",
-      "summaryHint": "旷行科技完成A1轮融资，年内两轮累计超亿元 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -124,51 +141,135 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-r3604k",
-      "type": "funding",
-      "title": "Anthropic豪掷170亿美元采购英伟达芯片 巨额融资加码AI算力布局 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CdjVWOHA1S2E2dTJQSjFHRHpfOEJKOVlSbmt0NEl6MVU4MWVWMGFYZGhxTGp0YnlQXzhyOXMzUkxfQm9OdUxPaUhxUWNOX3pTeFh3?oc=5",
+      "id": "rss-google_news_cn_36kr_deals-6ntfwr",
+      "type": "news",
+      "title": "雷军赶上AI大模型的末班车 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DbXIyN3hnR1pfNmJHSndyOTN4b1lFVnZYNEQ2d1NzT3hXMXlicl91SjNldk0tdDBMdnFHYVV5d0dzZEVRWlhjX0d0MVZpUQ?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-16T11:24:00.000Z",
-      "summaryHint": "Anthropic豪掷170亿美元采购英伟达芯片 巨额融资加码AI算力布局 &nbsp;&nbsp; eu.36kr.com",
+      "publishedAt": "2026-12-20T21:26:00.000Z",
+      "summaryHint": "雷军赶上AI大模型的末班车 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "170亿"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-rja1em",
-      "type": "funding",
-      "title": "DELTIC AI完成数千万元融资，清华系团队打造企业安全与主权模型基础设施 - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSLTlRd3Q0TlRUMVhRaXlzX0J5eFRyRHBtV1QwRjhMcTNwOTdyYXF0X3NTUEY5YmFTdVQtbkxqNlV0U09BSks4RjhSVjJadl84azJB?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-15T16:38:00.000Z",
-      "summaryHint": "DELTIC AI完成数千万元融资，清华系团队打造企业安全与主权模型基础设施 &nbsp;&nbsp; eu.36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "deal_rss"
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-yfy07u",
-      "type": "funding",
-      "title": "NovaLook AI衣橱盘活平台启动天使轮融资 用AI技术激活真实个人衣橱价值 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tbUFBQWxtTkxzdGZxd2ZJdDBBdHdxcHhhbUJtS1JRNWV0WDJ4MDJQMnRHeVdMTFZWdU42ZXZBSzFfbWJPWkZOcjdMNU5Jb21FeVdv?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-15T11:21:00.000Z",
-      "summaryHint": "NovaLook AI衣橱盘活平台启动天使轮融资 用AI技术激活真实个人衣橱价值 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-8kojsg",
+      "type": "news",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T13:21:15.000Z",
+      "summaryHint": "模型与硬件的协同边界，正在被重新定义",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-sze0wj",
+      "type": "news",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T13:10:09.000Z",
+      "summaryHint": "从算得更少转向硬件代价最小",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-get7yh",
+      "type": "news",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T12:53:41.000Z",
+      "summaryHint": "俄罗斯方块专治顶级AI",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-htlcb4",
+      "type": "news",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T12:47:42.000Z",
+      "summaryHint": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-gegh4j",
+      "type": "news",
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T09:23:58.000Z",
+      "summaryHint": "科学大模型正在突破人类感知极限",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-hcjpwx",
+      "type": "news",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T09:19:59.000Z",
+      "summaryHint": "一方客厅养一方机器人，专治买完吃灰",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-irol3i",
+      "type": "news",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T07:11:46.000Z",
+      "summaryHint": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-w0y04y",
+      "type": "news",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T07:04:25.000Z",
+      "summaryHint": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-ult4yd",
+      "type": "news",
+      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-20T07:02:36.000Z",
+      "summaryHint": "A社禁止外人用Claude研究预训练，自家模型却不受限",
+      "tags": [
+        "china",
+        "funding"
+      ]
     },
     {
       "id": "rss-qbitai-xx4hpq",
@@ -178,109 +279,6 @@
       "source": "qbitai",
       "publishedAt": "2026-12-19T15:59:08.000Z",
       "summaryHint": "想成为死前发财的游戏界梵高。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-q7y96x",
-      "type": "news",
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T15:56:44.000Z",
-      "summaryHint": "没拍到的东西，也能被AI猜出来了！",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ilb1bi",
-      "type": "news",
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517993.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T00:48:24.000Z",
-      "summaryHint": "从预测结构到设计功能，生命科学迎来关键跃迁",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-jjea3w",
-      "type": "news",
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "url": "https://www.qbitai.com/2026/12/517995.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T00:44:48.000Z",
-      "summaryHint": "未来数学论文的价值更多体现在叙事上",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-6r6hgn",
-      "type": "news",
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "url": "https://www.qbitai.com/2026/12/517989.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T00:38:55.000Z",
-      "summaryHint": "编程成本暴降30%",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-4dydho",
-      "type": "news",
-      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-      "url": "https://www.qbitai.com/2026/12/517984.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T14:40:25.000Z",
-      "summaryHint": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-b8j5ir",
-      "type": "news",
-      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-      "url": "https://www.qbitai.com/2026/12/517972.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T13:33:17.000Z",
-      "summaryHint": "大Bench理论是对的",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-vg01sd",
-      "type": "news",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T09:38:37.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-wv4wyy",
-      "type": "news",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-18T09:38:27.000Z",
-      "summaryHint": "Livo要做仿生大脑。",
       "tags": [
         "china",
         "funding"
