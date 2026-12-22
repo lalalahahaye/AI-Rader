@@ -1,7 +1,69 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T15:29:12.911Z",
+  "updatedAt": "2026-12-22T14:05:50.641Z",
   "items": [
+    {
+      "id": "rss-google_news_cn_36kr_deals-sdgdtr",
+      "type": "funding",
+      "title": "AI助手Pickle融资1000亿韩元 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pclVLR1AyY0RTOTJ0QUs1eENzRjZYczhpZzBudlJUNVRRbU5UMXU3R1J0dTctMmNBNXRraVpsQXBENlhtOVpFenBXUi1ieWJ3U3VOUE9mTGx2aEpyMGc?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-22T08:17:43.000Z",
+      "summaryHint": "AI助手Pickle融资1000亿韩元 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "1000亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-igxtmm",
+      "type": "funding",
+      "title": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zVUJ5U2RiaUpNUnZjX3NCYVQ2TUtDcl9XN1ZiU0RkblhMbzZxNHJhd2ViRlFXOXJwd1F4X3M1aVJEcEwxQ3ZOMlNDNjZJdm1GZEZtNmN1cU9UUmNfbVE?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-22T00:31:35.000Z",
+      "summaryHint": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-26cpvn",
+      "type": "funding",
+      "title": "搭建AI音乐工业化底座 音行三界启动种子轮融资探索音乐产业新机遇 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51TkpPOWUtemh3V3dfV05JQUlQZWJwOTVZWVVHV1ZFVnlkTXdCaGRjaUQyRlMtVDZkVjEtaWstTDBvWXUzQ2J0Ml8xMmlRdFVfYjAw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-21T16:27:00.000Z",
+      "summaryHint": "搭建AI音乐工业化底座 音行三界启动种子轮融资探索音乐产业新机遇 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "种子轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-dgmfse",
+      "type": "funding",
+      "title": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14WlVpZ3oxYzhyQUlDdzExTzBRUmxuMzlLQ3RrY1ZSRHF6VnJNLWVQdGZUbVo1YnhVdmZGOUlKZEIzRU1DWV9GZkpLSndvWVp1OVg4?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-21T10:43:00.000Z",
+      "summaryHint": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-iaaenf",
       "type": "funding",
@@ -18,6 +80,23 @@
       ]
     },
     {
+      "id": "rss-google_news_en_deals-77xj5n",
+      "type": "funding",
+      "title": "Meshy Closes Nearly $400 Million Series B, Shattering AI 3D Generation Funding Record at Over $1.5 Billion Valuation - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Jcl9vRW1xNnF1YjJVcDhxc2MtMFMyWTlaRy16LTlaM3pkZUhHSlk4blBIMmE4aTJJaUUzeEdpYnhJVTlHWmZsVWpVRjdWUUJuakswMUoycl9YQnozdF9UOVp2X2RQRmVLZnEzZF9sMmNlMHlvZ2c?oc=5",
+      "source": "google_news_en_deals",
+      "publishedAt": "2026-12-20T10:24:46.000Z",
+      "summaryHint": "Meshy Closes Nearly $400 Million Series B, Shattering AI 3D Generation Funding Record at Over $1.5 Billion Valuation &nbsp;&nbsp; BigGo Finance",
+      "tags": [
+        "us",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "Series B",
+      "amount": "$400 Million"
+    },
+    {
       "id": "rss-google_news_cn_36kr_deals-u1kfdg",
       "type": "funding",
       "title": "89年人大博士，靠一颗8克的豆子融资数千万：顺为资本、金山办公出手 - 36Kr",
@@ -25,21 +104,6 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-20T08:36:00.000Z",
       "summaryHint": "89年人大博士，靠一颗8克的豆子融资数千万：顺为资本、金山办公出手 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-d21oy1",
-      "type": "funding",
-      "title": "中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16eDc4X3lSeWFSVUZna3VYZ2RhcHpkeHFnTFRiQkIzZUl0QzFtM0hrS0dneEZEV3B2RHlpVXc2Mk96S1NhanJIMk96WFU4UQ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-19T10:00:00.000Z",
-      "summaryHint": "中国公司全球化周报｜腾讯云与中东四家企业达成合作 / 戴盟机器人获数亿元战略融资 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -110,34 +174,144 @@
       "amount": "3500万"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-osu31u",
-      "type": "funding",
-      "title": "清智创游AI交互内容MCN机构 天使轮融资项目招募 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rRGZIUXJscHl1THdiMkd4X1pvWXJHLU9SS2hIOUF4WERyOVFXemlkTEdXUndfU0RTa2tjOUllZU1WTEIycUxkSHZvYWxkVGxVZ05V?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-16T18:05:00.000Z",
-      "summaryHint": "清智创游AI交互内容MCN机构 天使轮融资项目招募 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-s9y5ub",
+      "type": "news",
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T12:54:47.000Z",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
+        "funding"
+      ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-owydgh",
-      "type": "funding",
-      "title": "测算显示AI芯片行业97%收入来自循环融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xekhWRXQ2VUxOOWhMTEk5UkpGOW5RY1RvWmRaTzIwQ1pEbmRObndsRVM2Z1ktcGJ6WlREUUVnRkxYekR4MnpjbHB3bW1wREt0R1RaNEVncjM?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-16T14:53:00.000Z",
-      "summaryHint": "测算显示AI芯片行业97%收入来自循环融资 &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-ecgkh5",
+      "type": "news",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T11:40:54.000Z",
+      "summaryHint": "WALL-B具身通用模型撑起复杂任务",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-cga2wd",
+      "type": "news",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T09:50:34.000Z",
+      "summaryHint": "纯电续航1100km",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-b67ann",
+      "type": "news",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T06:31:15.000Z",
+      "summaryHint": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-sovb8u",
+      "type": "news",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T06:18:37.000Z",
+      "summaryHint": "宝马紧急回应",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-tk0y31",
+      "type": "news",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T05:49:31.000Z",
+      "summaryHint": "Token 用得起，也用得放心",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-dxjf2m",
+      "type": "news",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T05:18:11.000Z",
+      "summaryHint": "本来只是查个小漏洞，结果一路追到了1996年",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-gdce5u",
+      "type": "news",
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T05:02:17.000Z",
+      "summaryHint": "奥特曼&#038;达里奥专属小情歌笑拉了",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-qq3yjt",
+      "type": "news",
+      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+      "url": "https://www.qbitai.com/2026/12/518713.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T03:41:04.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-b3mfje",
+      "type": "news",
+      "title": "2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！",
+      "url": "https://www.qbitai.com/2026/12/518701.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-22T03:36:11.000Z",
+      "summaryHint": "12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_thesis-ie1dxq",
+      "type": "news",
+      "title": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？ - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16dDkwQXp2MS0xdXA3QlJsUUx5MzBBMFByenFNb0tYbE50U19vbHFoS01zclJqOWxMSXk2aGlPOC15RV93NXZOVDdtUkJWTTBxb3NlMlNhMFI3azJqTW04Tg?oc=5",
+      "source": "google_news_cn_thesis",
+      "publishedAt": "2026-12-22T01:14:56.000Z",
+      "summaryHint": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？ &nbsp;&nbsp; ThePaper.cn",
+      "tags": [
+        "china",
+        "funding"
       ]
     },
     {
@@ -155,136 +329,6 @@
       ]
     },
     {
-      "id": "rss-qbitai-8kojsg",
-      "type": "news",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T13:21:15.000Z",
-      "summaryHint": "模型与硬件的协同边界，正在被重新定义",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-sze0wj",
-      "type": "news",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T13:10:09.000Z",
-      "summaryHint": "从算得更少转向硬件代价最小",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-get7yh",
-      "type": "news",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T12:53:41.000Z",
-      "summaryHint": "俄罗斯方块专治顶级AI",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-htlcb4",
-      "type": "news",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T12:47:42.000Z",
-      "summaryHint": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-gegh4j",
-      "type": "news",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T09:23:58.000Z",
-      "summaryHint": "科学大模型正在突破人类感知极限",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-hcjpwx",
-      "type": "news",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "url": "https://www.qbitai.com/2026/12/518025.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T09:19:59.000Z",
-      "summaryHint": "一方客厅养一方机器人，专治买完吃灰",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-irol3i",
-      "type": "news",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "url": "https://www.qbitai.com/2026/12/518022.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T07:11:46.000Z",
-      "summaryHint": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-w0y04y",
-      "type": "news",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "url": "https://www.qbitai.com/2026/12/518015.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T07:04:25.000Z",
-      "summaryHint": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ult4yd",
-      "type": "news",
-      "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-      "url": "https://www.qbitai.com/2026/12/518018.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-20T07:02:36.000Z",
-      "summaryHint": "A社禁止外人用Claude研究预训练，自家模型却不受限",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-xx4hpq",
-      "type": "news",
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-19T15:59:08.000Z",
-      "summaryHint": "想成为死前发财的游戏界梵高。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
       "id": "hn-alg-50922709",
       "type": "news",
       "title": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
@@ -295,20 +339,6 @@
       "tags": [
         "generative",
         "us"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_deals-9262he",
-      "type": "news",
-      "title": "科创板 - chinastarmarket.cn",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnbFJJaUdXQmR6VlR2S1EtODFiVlk5R3YwZ25LSmtLVXg5NTd3a0tIYXM5WFZ4Wm9wT0VGeE1HYjVnUzdPOTFoZTZnZUh0NHBRLWlOR1dwNEk?oc=5",
-      "source": "google_news_cn_deals",
-      "publishedAt": "2026-12-15T09:25:35.000Z",
-      "summaryHint": "科创板 &nbsp;&nbsp; chinastarmarket.cn",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
       ]
     }
   ]
