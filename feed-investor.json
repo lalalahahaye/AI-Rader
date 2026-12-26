@@ -1,23 +1,323 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:52:22.338Z",
+  "updatedAt": "2026-12-26T13:09:37.890Z",
   "items": [
     {
-      "id": "rss-google_news_en_deals-77xj5n",
+      "id": "rss-google_news_cn_36kr_deals-u45f4o",
       "type": "funding",
-      "title": "Meshy Closes Nearly $400 Million Series B, Shattering AI 3D Generation Funding Record at Over $1.5 Billion Valuation - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Jcl9vRW1xNnF1YjJVcDhxc2MtMFMyWTlaRy16LTlaM3pkZUhHSlk4blBIMmE4aTJJaUUzeEdpYnhJVTlHWmZsVWpVRjdWUUJuakswMUoycl9YQnozdF9UOVp2X2RQRmVLZnEzZF9sMmNlMHlvZ2c?oc=5",
-      "source": "google_news_en_deals",
-      "publishedAt": "2026-12-20T10:24:46.000Z",
-      "summaryHint": "Meshy Closes Nearly $400 Million Series B, Shattering AI 3D Generation Funding Record at Over $1.5 Billion Valuation &nbsp;&nbsp; BigGo Finance",
+      "title": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iME9ZTUNKMTRJa3hubVp2RFBldm11akt4U2ZpZ3U3Vy1RVTF1NXJuRjhpelJ6d1pDVnM2N2tqTTBGLURqZXRndXZicjhDVnNi?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-26T10:01:35.000Z",
+      "summaryHint": "水域具身智能公司完成数千万A+轮融资，押注海洋物理AI｜硬氪首发 &nbsp;&nbsp; 36Kr",
       "tags": [
-        "us",
+        "china",
         "funding",
         "deal_rss",
         "deal_signal"
       ],
-      "round": "Series B",
-      "amount": "$400 Million"
+      "round": "A+轮融资"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-otal6h",
+      "type": "funding",
+      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13NV9VMzhna1RjZ082U05ucXJtVnJuZlV4cERKUzU1X0dFLWVnWnl2SWdlcUZCeFFHYWZwZFFCemsxX1R5VWF0eEN3eDBQelZET0ZJ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-25T09:20:58.000Z",
+      "summaryHint": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-z2mh10",
+      "type": "funding",
+      "title": "30亿融资只是门票，元戎的下一场硬仗在Robotaxi与物理AI - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04emJhNEFVWEJzQWo2VHRHeVJrMU5oLS1vZlR1OTN1cVNCSWk3SFhUVFo5UkJIZmJ2VE1BaUtwN1BTZTNDb210UjEtTElhQ2s?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-25T02:10:47.000Z",
+      "summaryHint": "30亿融资只是门票，元戎的下一场硬仗在Robotaxi与物理AI &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "30亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-fhdbpg",
+      "type": "funding",
+      "title": "AI火热，旅游创投融资为何越来越冷？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GTGlOdFE1blg1eUFHVVFYNFdLUFl0Vk41SDJUTjNmZl90U2RvZERnUzFtMkYxeUZwQkhCbnQ5T2xqSzJ2ZmtJd3VjRjMxQQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-24T16:03:00.000Z",
+      "summaryHint": "AI火热，旅游创投融资为何越来越冷？ &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-tjoanh",
+      "type": "funding",
+      "title": "亿元级融资落地，豌豆智能半年内完成两轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02cVNXMlNQQm4yM0pZWHdOclVrOEdDWGFfV1ktbGJnT2MyR0w4cWR2VE9OT0xjZG9XcWFMWkJjd1hVNGdIWHVyaE05QQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-23T09:40:00.000Z",
+      "summaryHint": "亿元级融资落地，豌豆智能半年内完成两轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-v2274v",
+      "type": "funding",
+      "title": "英伟达，今年豪掷700亿美元押注AI行业 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQSWtlSlpmTWhXYkxVemJPSW5LQlVneUFDQmRKek9NSkhjdWszU28wNFZDMDBDZWFPSXRfMVNmcHVkN2N6VDVsUFhaa2V0UQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-22T20:10:00.000Z",
+      "summaryHint": "英伟达，今年豪掷700亿美元押注AI行业 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "700亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-sgsff4",
+      "type": "funding",
+      "title": "4.55亿美元融资背后，具身智能开始挑战亚毫米级工业装配！首程控股为何看好它石智航？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mWndDYUptZW5yNGtzOU0wNUJlZWpseE9PNVQzMkxrdUtBRXI2ZEd5UVJmb3FPWGtYX1E2OG4tbkQ1a1lFRENqZXNaYw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-22T19:10:00.000Z",
+      "summaryHint": "4.55亿美元融资背后，具身智能开始挑战亚毫米级工业装配！首程控股为何看好它石智航？ &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "4.55亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-igxtmm",
+      "type": "funding",
+      "title": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zVUJ5U2RiaUpNUnZjX3NCYVQ2TUtDcl9XN1ZiU0RkblhMbzZxNHJhd2ViRlFXOXJwd1F4X3M1aVJEcEwxQ3ZOMlNDNjZJdm1GZEZtNmN1cU9UUmNfbVE?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-22T00:31:35.000Z",
+      "summaryHint": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-oyujd7",
+      "type": "funding",
+      "title": "搭建AI 音乐工业化底座，音行三界寻求种子轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvZDEzdXNhZzZIcW9JOVNjNm4yNDgzVmhhNTNtVlFmVkZJaTlSSVdsOXpWSUV5eUE0ODNTaVlDODlaSmV2WGl6TVRaU3lCdw?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-21T16:27:00.000Z",
+      "summaryHint": "搭建AI 音乐工业化底座，音行三界寻求种子轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "种子轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-sdgdtr",
+      "type": "funding",
+      "title": "AI助手Pickle融资1000亿韩元 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pclVLR1AyY0RTOTJ0QUs1eENzRjZYczhpZzBudlJUNVRRbU5UMXU3R1J0dTctMmNBNXRraVpsQXBENlhtOVpFenBXUi1ieWJ3U3VOUE9mTGx2aEpyMGc?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-21T16:03:00.000Z",
+      "summaryHint": "AI助手Pickle融资1000亿韩元 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "amount": "1000亿"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-dgmfse",
+      "type": "funding",
+      "title": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14WlVpZ3oxYzhyQUlDdzExTzBRUmxuMzlLQ3RrY1ZSRHF6VnJNLWVQdGZUbVo1YnhVdmZGOUlKZEIzRU1DWV9GZkpLSndvWVp1OVg4?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-21T10:43:00.000Z",
+      "summaryHint": "智维AI携维保大模型切入车险行业AI智能体转型场景 寻求融资赋能产业升级 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-qbitai-27wtg8",
+      "type": "news",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T11:41:30.000Z",
+      "summaryHint": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-fh68ho",
+      "type": "news",
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T06:43:31.000Z",
+      "summaryHint": "OpenAI要办学校了。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-eefoib",
+      "type": "news",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T06:40:41.000Z",
+      "summaryHint": "AI的数据供给，也要拼工业化",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-t5pjrl",
+      "type": "news",
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T06:31:51.000Z",
+      "summaryHint": "从精准归因到能力演进",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-cilxrh",
+      "type": "news",
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T06:25:13.000Z",
+      "summaryHint": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-fw3dw7",
+      "type": "news",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "summaryHint": "支持以文搜图、以图搜图及局部区域搜索。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-ef6sjw",
+      "type": "news",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T01:57:19.000Z",
+      "summaryHint": "Claude此前就被质疑故意搞砸AI研究",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-hq5ehb",
+      "type": "news",
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T01:53:26.000Z",
+      "summaryHint": "6.3 Astra薅羊毛，薅了个寂寞",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-3zhm7q",
+      "type": "news",
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-26T01:41:15.000Z",
+      "summaryHint": "产业AI走向去中心化",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-pfmml1",
+      "type": "news",
+      "title": "明星GPU算力云，“塌房”了 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yVWgwOTI3azU2X3ZDWnI0NUphQy12azJ4blB3Wk9RUkxUQmQ4OVVQVWV4TGRDS3dULXM4YU14Rmh2Wm5ob0VOTVVRUQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-25T12:22:24.000Z",
+      "summaryHint": "明星GPU算力云，“塌房”了 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-p8sqws",
+      "type": "news",
+      "title": "两个95后，估值468亿 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FMm9kajRWX20taVF3aHZ2a1NuRHBydmw2cWpwSk5yM2wyTVE2R2cxdEdHV25zUzRjWWVEY21mYW44SkcweWI2UXc5cDlYUS1D?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-25T09:34:00.000Z",
+      "summaryHint": "两个95后，估值468亿 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
     },
     {
       "id": "rss-qbitai-5emheb",
@@ -26,97 +326,6 @@
       "url": "https://www.qbitai.com/2026/12/519501.html",
       "source": "qbitai",
       "publishedAt": "2026-12-25T07:33:54.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ej1dbl",
-      "type": "news",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T07:27:55.000Z",
-      "summaryHint": "Adam之父也差点丢饭碗",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ecpkqa",
-      "type": "news",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "url": "https://www.qbitai.com/2026/12/519467.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T07:24:56.000Z",
-      "summaryHint": "脏数据清洗、网页开发一句话搞定",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-tz73qp",
-      "type": "news",
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "url": "https://www.qbitai.com/2026/12/519455.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T06:46:15.000Z",
-      "summaryHint": "“需要制造制造机器的机器”",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-c6606k",
-      "type": "news",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T06:04:38.000Z",
-      "summaryHint": "模型、MCP、Agent三大网关合一",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-dt6hf",
-      "type": "news",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T03:44:33.000Z",
-      "summaryHint": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-tx2mr1",
-      "type": "news",
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "url": "https://www.qbitai.com/2026/12/519374.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T03:37:53.000Z",
-      "summaryHint": "方言也没问题",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-br8us1",
-      "type": "news",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-25T01:13:15.000Z",
-      "summaryHint": "17个Agent，自己把婚结了、娃养了",
       "tags": [
         "china",
         "funding"
@@ -136,42 +345,17 @@
       ]
     },
     {
-      "id": "rss-qbitai-jhq78t",
+      "id": "rss-google_news_cn_36kr_deals-ql3tls",
       "type": "news",
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-24T10:35:52.000Z",
-      "summaryHint": "12月23日，海信举办以“致敬电影&#038;游戏发烧友”为主题的2027年度新品发布会",
+      "title": "6346亿重仓AI与具身机器人，2026年中国资本流向哪？ - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TdTlieG1Gc20zem1XaHRXdzlPR0VzVzJyMlhrV3E4dllZTVd0Q2toMjF1R21Jdzh6aGIxS2MyWHVldy12NmduSzlhckFTTFo3?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-24T16:11:00.000Z",
+      "summaryHint": "6346亿重仓AI与具身机器人，2026年中国资本流向哪？ &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-w9xzw2",
-      "type": "news",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-24T09:46:28.000Z",
-      "summaryHint": "亮出中国版“AI联合科学家”",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-techcrunch_ai-l1x5y1",
-      "type": "news",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "techcrunch_ai",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "summaryHint": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "tags": [
         "funding",
-        "us"
+        "deal_rss"
       ]
     },
     {
