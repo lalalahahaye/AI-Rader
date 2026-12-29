@@ -1,7 +1,87 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:44:33.840Z",
+  "updatedAt": "2026-12-29T15:04:04.707Z",
   "items": [
+    {
+      "id": "rss-google_news_cn_36kr_deals-nucqna",
+      "type": "funding",
+      "title": "AI编译物理世界，拓扑思寻求Pre-A轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11UzAtUEFISnZpUVJmR2gtU3ZyNjRnd3pxV2x2TjVUNXdGOEVGMXB5TjREdUprdVhfTlc0bWtWcDVnd2djZzU4N293SlNkaXRp?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-29T09:45:03.000Z",
+      "summaryHint": "AI编译物理世界，拓扑思寻求Pre-A轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "Pre-A"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-l0x0to",
+      "type": "funding",
+      "title": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ad3VRWjhzZXFDaGRLdllPYkwtX0NfMjZpTXlrMnRZQkNodXhyX2dCcjk5cXlBN1IxVjVUQWxFSXdscFU3dUNfZHVjbV94N1JrbS1n?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-28T17:42:00.000Z",
+      "summaryHint": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "种子轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-o2hyec",
+      "type": "funding",
+      "title": "AI匹配职场专家，职引人启动Pre-A轮融资 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fVDdxejJrTnFOMUZiWlR5VTBndDR6RTBxRmRnZUxGRkN1UG1DdGx4MllEeE9oX21XRWoydWhZN2QwV1E5dy1hNzNfbmQtZDl5?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summaryHint": "AI匹配职场专家，职引人启动Pre-A轮融资 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "Pre-A"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-gzvhqi",
+      "type": "funding",
+      "title": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1NE8yVkE3b0RtNUxQMWlDSHpNY21YNG41Nl9QVXdEeU9zdDFIOXVLVXJpQ2RZS1ZsMVFqWXhrS1FzQXlJb3VGYlpSMkxMQQ?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-28T10:46:00.000Z",
+      "summaryHint": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "战略轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-5f64t8",
+      "type": "funding",
+      "title": "一人公司跑出超级个体 泽棣开启天使轮融资计划 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JOWtTcXhIZG1PcEdzSGhDSHF3M3ZqRTVLdENnRDJKbC1nd1JUZ3FuV0ZwMjYtRnpFaEhyaUhyYmlCTGsycDdwLTJXYktYVVJMaUVv?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-28T10:16:00.000Z",
+      "summaryHint": "一人公司跑出超级个体 泽棣开启天使轮融资计划 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "天使轮"
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-jb1yzu",
       "type": "funding",
@@ -16,6 +96,22 @@
         "deal_rss",
         "deal_signal"
       ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-vhiazg",
+      "type": "funding",
+      "title": "Annapurna开放研究社区寻求种子轮融资 - www.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HOTJWODExWlVPZTl6U3JNSnM1MHFoYXhWM0QxeEltcW1GV1ZFd0ZfVGIzdTUxZVVaVGFiUld2NDVmam91RE8wNWtYRURKNkdm?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-28T08:08:16.000Z",
+      "summaryHint": "Annapurna开放研究社区寻求种子轮融资 &nbsp;&nbsp; www.36kr.com",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ],
+      "round": "种子轮"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-oyx6eq",
@@ -34,59 +130,28 @@
       "round": "Pre-A"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-s2akp1",
-      "type": "funding",
-      "title": "工业工艺破解对虾养殖痛点，大龙寻求分期融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WamJSamxEbThUYXhLS3dOOFBhVU1qNEc1N0dycF9jUHhBTWYyOVVYbkxqV3MtSUpJQjNQVjhuN09ScTFsSG80SC1Id2VHd1V2?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-28T02:41:35.000Z",
-      "summaryHint": "工业工艺破解对虾养殖痛点，大龙寻求分期融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-44x7sk",
       "type": "funding",
-      "title": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 - 36氪",
+      "title": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 - 36Kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5LTljOVU2ZUdETE9MUzhycjNqRm9VZlFxcDhXWlNXemhBY3ZlN0JwZVNBeWpHaEUyOS14ckVaS0tST2xVSUR2cU9qWGlvUQ?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-27T18:21:00.000Z",
-      "summaryHint": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 &nbsp;&nbsp; 36氪",
+      "summaryHint": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
         "deal_rss",
         "deal_signal"
       ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-1r549x",
-      "type": "funding",
-      "title": "Annapurna开放研究社区寻求种子轮融资 - 36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RNkV2NkFJck82OXhBY0hIYjdwdlV0d1ByZWRBbkdHWmJwLUk5UUtMbU1lR1IxYVhvWWVhR2JscXZ6NkZIa3EzeEhYcw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-27T15:52:00.000Z",
-      "summaryHint": "Annapurna开放研究社区寻求种子轮融资 &nbsp;&nbsp; 36kr.com",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "种子轮"
     },
     {
       "id": "rss-google_news_cn_36kr_deals-5dmmom",
       "type": "funding",
-      "title": "AI闯关破解孩子自律难，成长王寻求天使轮融资 - 36氪",
+      "title": "AI闯关破解孩子自律难，成长王寻求天使轮融资 - 36Kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mOVJzRG4xaXdxRTdpSGY4eHZ1UjZXcFk5STZ4SHJ6VmZYZnJjSTlBMUNRQ0x6TzdfTi1XbjZXaVJSaDRPVWZ0UXB1MVVqdw?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-27T14:06:00.000Z",
-      "summaryHint": "AI闯关破解孩子自律难，成长王寻求天使轮融资 &nbsp;&nbsp; 36氪",
+      "summaryHint": "AI闯关破解孩子自律难，成长王寻求天使轮融资 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -94,37 +159,6 @@
         "deal_signal"
       ],
       "round": "天使轮"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-41ex5q",
-      "type": "funding",
-      "title": "合成人群重塑商业决策 iMario正式启动天使轮融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TVWJPRFA3Vi1mcEtmdXQ5MllHX2xkWXk3ek5oTWpRcHd5U1hIS0tUZW5nOHpwRlVxTjE3YzhhSXJvQUROdFBKcmNvVnpUV01QaHBV?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-27T10:36:00.000Z",
-      "summaryHint": "合成人群重塑商业决策 iMario正式启动天使轮融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "天使轮"
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-j4m847",
-      "type": "funding",
-      "title": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LbDB5OF8tUlNDNl9wLUs5d2RINk5Cb0lSTUtkTTlHVjZSdWhsbDZFZkZXczRqNjFsUTVGY1N2ODY4RVBJanVDYnNENUZWQQ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-26T11:00:00.000Z",
-      "summaryHint": "北航系团队做全倾转eVTOL，对标Joby Aviation、半年再获数千万融资｜硬氪首发 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
     },
     {
       "id": "rss-google_news_cn_36kr_deals-z1gwah",
@@ -158,28 +192,51 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-aqmy2i",
-      "type": "funding",
-      "title": "30亿融资只是门票，元戎的下一场硬仗在Robotaxi与物理AI - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlMGtrUklRNzBhWkczS0RMb0xxQktzeUZ5QnRYeEtfdGFlS29YOEJJeTdudjhfQ0lCRmFWSnRnRjJ4UGRnUHFCc0JLZHBwZw?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-24T10:07:00.000Z",
-      "summaryHint": "30亿融资只是门票，元戎的下一场硬仗在Robotaxi与物理AI &nbsp;&nbsp; 36Kr",
+      "id": "rss-qbitai-5fnkuo",
+      "type": "news",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-29T09:43:52.000Z",
+      "summaryHint": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
       "tags": [
         "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "amount": "30亿"
+        "funding"
+      ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-o08p77",
+      "id": "rss-qbitai-yc4o9o",
+      "type": "news",
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "url": "https://www.qbitai.com/2026/12/520049.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-29T09:20:50.000Z",
+      "summaryHint": "连夜换上DeepSeek",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-xupnca",
+      "type": "news",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+      "url": "https://www.qbitai.com/2026/12/520043.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-29T07:58:20.000Z",
+      "summaryHint": "今天慢的，明天就会变快；今天贵的，明天就会变便宜。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-xu189x",
       "type": "news",
       "title": "项目新势榜 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TdGVtejVoT21iU1hQWE5HbzkwZTQ0N0J2WTFfc1k5aGZZYzRKQy02NFdxSEdqWXh3NGpfdFJCUEZSRnlUZzJ2My1GME1nVzZ5aUpzVXBVSUxzdGkyUVE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIa2Jsb0ZqZ09tQUlVbV9VYzlrQkcwS2d2dnBEYXBZTnFseWw4WkE4TmNJWENrZWY0SWJoc0dxTWtSN0wwY1d2bXJ2SXRaUFFQcWNadDV6b1ZRUnZkZXc?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-28T13:32:32.000Z",
+      "publishedAt": "2026-12-29T07:13:08.000Z",
       "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
@@ -188,153 +245,65 @@
       ]
     },
     {
-      "id": "rss-qbitai-sfexd5",
+      "id": "rss-qbitai-5g0bom",
       "type": "news",
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-28T07:32:44.000Z",
-      "summaryHint": "巨头集体拉闸",
+      "publishedAt": "2026-12-29T06:47:36.000Z",
+      "summaryHint": "国产算力快速适配",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-flrxay",
+      "id": "rss-qbitai-9pfkxm",
       "type": "news",
-      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "url": "https://www.qbitai.com/2026/12/520014.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-28T07:02:16.000Z",
-      "summaryHint": "成本节省率最高达66.5%",
+      "publishedAt": "2026-12-29T04:56:02.000Z",
+      "summaryHint": "OpenAI又把编程门槛打下来了！",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-2wr28d",
+      "id": "rss-qbitai-wogs2y",
       "type": "news",
-      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "url": "https://www.qbitai.com/2026/12/519999.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-28T05:51:57.000Z",
-      "summaryHint": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "publishedAt": "2026-12-29T03:17:30.000Z",
+      "summaryHint": "教机器人新本领，只需三步",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-10kknl",
+      "id": "rss-qbitai-hj0vgq",
       "type": "news",
-      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "url": "https://www.qbitai.com/2026/12/519988.html",
       "source": "qbitai",
-      "publishedAt": "2026-12-28T03:59:39.000Z",
-      "summaryHint": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "publishedAt": "2026-12-29T02:51:21.000Z",
+      "summaryHint": "“Agent一天，地上一年”",
       "tags": [
         "china",
         "funding"
       ]
     },
     {
-      "id": "rss-qbitai-atjz7a",
+      "id": "rss-google_news_cn_36kr_deals-qxpdht",
       "type": "news",
-      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-28T02:58:09.000Z",
-      "summaryHint": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-qg1i7p",
-      "type": "news",
-      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
-      "url": "https://www.qbitai.com/2026/12/519877.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-28T00:37:34.000Z",
-      "summaryHint": "6天时间，从弱BSD干到强BSD",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-ce08y7",
-      "type": "news",
-      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
-      "url": "https://www.qbitai.com/2026/12/519851.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-27T11:16:52.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-tr0454",
-      "type": "news",
-      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
-      "url": "https://www.qbitai.com/2026/12/519825.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-27T11:06:33.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-dngyqi",
-      "type": "news",
-      "title": "中国药企正在探索的肾病方向，被Claude科研猜想曝光了",
-      "url": "https://www.qbitai.com/2026/12/519838.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-27T11:05:09.000Z",
-      "summaryHint": "7款在研，1款上市，搭建肾病新药矩阵",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-dthuyq",
-      "type": "news",
-      "title": "刚刚，AI解决马桶水溅屁股难题",
-      "url": "https://www.qbitai.com/2026/12/519809.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-27T10:55:06.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-techcrunch_ai-o2mycs",
-      "type": "news",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "techcrunch_ai",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "summaryHint": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "tags": [
-        "funding",
-        "us"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-4c9xjv",
-      "type": "news",
-      "title": "6346亿重仓AI与具身机器人，2026年中国资本流向哪？ - 36氪",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPeFRsd0UyVjlCcElveDlqeldyUE9mbDZLVmRQU28tbEVRTFN2SXIyZ2tJVkdDLVlld0xWcDZoeDFudzlrd0NfSjhpVHp5Zw?oc=5",
+      "title": "项目新势榜 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51WHAyQXlTdGhaZGRVZjc5QTA4aU82N2hab0hTWFYxMDNmRk45OEpRWk1rb0ZObm5VZXVHT3FoRkZWQ3BsZEVVUmpLeFZ0QWpTVkhYLXl6U2FzcC1semRsV015NA?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-24T16:11:00.000Z",
-      "summaryHint": "6346亿重仓AI与具身机器人，2026年中国资本流向哪？ &nbsp;&nbsp; 36氪",
+      "publishedAt": "2026-12-29T00:05:36.000Z",
+      "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -342,13 +311,38 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_thesis-ie1dxq",
+      "id": "rss-qbitai-d8wk5x",
       "type": "news",
-      "title": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？ - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16dDkwQXp2MS0xdXA3QlJsUUx5MzBBMFByenFNb0tYbE50U19vbHFoS01zclJqOWxMSXk2aGlPOC15RV93NXZOVDdtUkJWTTBxb3NlMlNhMFI3azJqTW04Tg?oc=5",
-      "source": "google_news_cn_thesis",
-      "publishedAt": "2026-12-22T01:14:56.000Z",
-      "summaryHint": "AI内容生产迎来“世界模型+Agent”双轮时代：短剧和游戏的AI资产能打通吗？ &nbsp;&nbsp; ThePaper.cn",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "url": "https://www.qbitai.com/2026/12/519965.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-28T11:49:55.000Z",
+      "summaryHint": "在慢行业里做确定的事",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-f531qp",
+      "type": "news",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "url": "https://www.qbitai.com/2026/12/519961.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-28T09:56:53.000Z",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-tcfpkj",
+      "type": "news",
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "url": "https://www.qbitai.com/2026/12/519952.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-28T09:03:02.000Z",
+      "summaryHint": "工业仿真迎来Scaling新维度",
       "tags": [
         "china",
         "funding"
