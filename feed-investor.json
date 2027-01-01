@@ -1,14 +1,29 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:36:11.840Z",
+  "updatedAt": "2027-01-01T15:00:24.837Z",
   "items": [
+    {
+      "id": "rss-qbitai-75gngg",
+      "type": "funding",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T05:28:39.000Z",
+      "summaryHint": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "tags": [
+        "china",
+        "funding",
+        "deal_signal"
+      ],
+      "amount": "3亿元"
+    },
     {
       "id": "rss-google_news_cn_36kr_deals-jbiy76",
       "type": "funding",
       "title": "Clinical OS串联临床开发全流程，卫科礼以「AI原生CRO」寻求种子轮融资 - 36Kr",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RWWxCdVNsa3ZpcWNYQlo2ZWotM1RHY3cxcy1JOFQwMlBkS203VDBCTEtEdFRoTW9ZSXJycW16bV9vMm0wTkdGSHlQTQ?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-31T09:08:33.000Z",
+      "publishedAt": "2026-12-30T16:58:00.000Z",
       "summaryHint": "Clinical OS串联临床开发全流程，卫科礼以「AI原生CRO」寻求种子轮融资 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
@@ -35,6 +50,21 @@
       "round": "种子轮"
     },
     {
+      "id": "rss-google_news_cn_36kr_deals-ikcvqg",
+      "type": "funding",
+      "title": "融资快报 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCam1MZXA0cV9IYzBmSGFkV3llbWNpMldiODBpQ0dNZ2JHeHN2Z1VmaUcyRjFOZnh3MDVHUnlmNFBPampWd2t0a1Y3M1gwNnlxUE5HU0huSFJHTGV4?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-30T11:52:41.000Z",
+      "summaryHint": "融资快报 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
       "id": "rss-google_news_cn_36kr_deals-nucqna",
       "type": "funding",
       "title": "AI编译物理世界，拓扑思寻求Pre-A轮融资 - 36Kr",
@@ -53,11 +83,11 @@
     {
       "id": "rss-google_news_cn_36kr_deals-l0x0to",
       "type": "funding",
-      "title": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 - 36Kr",
+      "title": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 - eu.36kr.com",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ad3VRWjhzZXFDaGRLdllPYkwtX0NfMjZpTXlrMnRZQkNodXhyX2dCcjk5cXlBN1IxVjVUQWxFSXdscFU3dUNfZHVjbV94N1JrbS1n?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-28T17:42:00.000Z",
-      "summaryHint": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 &nbsp;&nbsp; 36Kr",
+      "summaryHint": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 &nbsp;&nbsp; eu.36kr.com",
       "tags": [
         "china",
         "funding",
@@ -83,10 +113,10 @@
       "round": "Pre-A"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-7tukyx",
+      "id": "rss-google_news_cn_36kr_deals-gzvhqi",
       "type": "funding",
       "title": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rU1ROZll0THI5TU9vbm41aVBHcVlYV1RNY0daejhFWnM5WDRSb01OMkswMFhUR1YyeldaVWlmcURRU1NqRS11XzRDYlU2LXg5?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1NE8yVkE3b0RtNUxQMWlDSHpNY21YNG41Nl9QVXdEeU9zdDFIOXVLVXJpQ2RZS1ZsMVFqWXhrS1FzQXlJb3VGYlpSMkxMQQ?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-28T10:46:00.000Z",
       "summaryHint": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 &nbsp;&nbsp; 36Kr",
@@ -114,21 +144,6 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-mpavd1",
-      "type": "funding",
-      "title": "MirroS三轮累计融资近亿美元 以Coding重构物理AI | 星连被投企业动态 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZR1pmQ3JPWlVYbGZYRU41NmR6em5HdjZONVdZYmpuT3JFM1FWU3Jzc0pfVFlJd2ZEejN6WDB0Mm1nZEwzZ2NmMWdUaTVrXzdjOGQ4?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-27T15:53:00.000Z",
-      "summaryHint": "MirroS三轮累计融资近亿美元 以Coding重构物理AI | 星连被投企业动态 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ]
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-5dmmom",
       "type": "funding",
       "title": "AI闯关破解孩子自律难，成长王寻求天使轮融资 - 36Kr",
@@ -143,6 +158,98 @@
         "deal_signal"
       ],
       "round": "天使轮"
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-uu7fc5",
+      "type": "news",
+      "title": "项目新势榜 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CdnV5WjdWbHQ2bjg2cjNZT2NWUnBsZUxzek1xdTdZT1c0Vmo0dzhnSzhRcHZTUFZ1dTdFS1Zac2JBRVgtUnRWRVdQc3RxWjkwX1RsQlN5M016U2ViSXc?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-31T13:10:14.000Z",
+      "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-qbitai-lrqgot",
+      "type": "news",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T08:16:03.000Z",
+      "summaryHint": "模型能力用于新的行业作业任务",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-m8s330",
+      "type": "news",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T08:08:17.000Z",
+      "summaryHint": "「我们真是一群弱智。」",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-jutaoj",
+      "type": "news",
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T07:51:19.000Z",
+      "summaryHint": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-jdexge",
+      "type": "news",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T07:40:32.000Z",
+      "summaryHint": "时空稀疏视觉大模型XeeAGI，面世了",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-jgmtpi",
+      "type": "news",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T06:30:02.000Z",
+      "summaryHint": "连10后都进命题组了",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-7zz95s",
+      "type": "news",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "source": "qbitai",
+      "publishedAt": "2026-12-31T05:21:39.000Z",
+      "summaryHint": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "tags": [
+        "china",
+        "funding"
+      ]
     },
     {
       "id": "rss-qbitai-4mw68p",
@@ -211,98 +318,6 @@
       ]
     },
     {
-      "id": "rss-qbitai-z7q1j7",
-      "type": "news",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T11:51:56.000Z",
-      "summaryHint": "10余款新品齐发，开发者突破100万",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-k2a4wz",
-      "type": "news",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T10:13:28.000Z",
-      "summaryHint": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-5dvuoy",
-      "type": "news",
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T08:09:17.000Z",
-      "summaryHint": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-vz9b4n",
-      "type": "news",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T07:52:09.000Z",
-      "summaryHint": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-nweu89",
-      "type": "news",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T06:13:28.000Z",
-      "summaryHint": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-mh9z1o",
-      "type": "news",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T06:06:28.000Z",
-      "summaryHint": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-2cikay",
-      "type": "news",
-      "title": "项目新势榜 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5VVQ1ZllMY0FRTHloRXhMdlUwOVRSRERIdzFGdmNIRjN2ZzdfbGpiMkFCbEE0cGNpa09XRWl0QXRTS185MGRtNkRyVlctZ3RUWnVlUjYxRWlRcVhfcGc?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-29T19:50:00.000Z",
-      "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss"
-      ]
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-ypvhpv",
       "type": "news",
       "title": "最强的共识赛道，正在分化 - 36Kr",
@@ -328,19 +343,6 @@
         "china",
         "funding",
         "deal_rss"
-      ]
-    },
-    {
-      "id": "rss-qbitai-5fnkuo",
-      "type": "news",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "url": "https://www.qbitai.com/2026/12/520070.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-29T09:43:52.000Z",
-      "summaryHint": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-      "tags": [
-        "china",
-        "funding"
       ]
     }
   ]
