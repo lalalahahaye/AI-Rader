@@ -1,22 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:00:24.837Z",
+  "updatedAt": "2027-01-02T13:47:35.527Z",
   "items": [
-    {
-      "id": "rss-qbitai-75gngg",
-      "type": "funding",
-      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-      "url": "https://www.qbitai.com/2026/12/520317.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T05:28:39.000Z",
-      "summaryHint": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-      "tags": [
-        "china",
-        "funding",
-        "deal_signal"
-      ],
-      "amount": "3亿元"
-    },
     {
       "id": "rss-google_news_cn_36kr_deals-jbiy76",
       "type": "funding",
@@ -65,22 +50,6 @@
       ]
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-nucqna",
-      "type": "funding",
-      "title": "AI编译物理世界，拓扑思寻求Pre-A轮融资 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11UzAtUEFISnZpUVJmR2gtU3ZyNjRnd3pxV2x2TjVUNXdGOEVGMXB5TjREdUprdVhfTlc0bWtWcDVnd2djZzU4N293SlNkaXRp?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-29T09:45:03.000Z",
-      "summaryHint": "AI编译物理世界，拓扑思寻求Pre-A轮融资 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "Pre-A"
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-l0x0to",
       "type": "funding",
       "title": "Sophon AI完成种子轮融资 聚焦AI长期记忆技术突破 - eu.36kr.com",
@@ -113,22 +82,6 @@
       "round": "Pre-A"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-gzvhqi",
-      "type": "funding",
-      "title": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1NE8yVkE3b0RtNUxQMWlDSHpNY21YNG41Nl9QVXdEeU9zdDFIOXVLVXJpQ2RZS1ZsMVFqWXhrS1FzQXlJb3VGYlpSMkxMQQ?oc=5",
-      "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-28T10:46:00.000Z",
-      "summaryHint": "樵弋连续完成两轮战略轮融资，推动AI计算光学产品批量落地 &nbsp;&nbsp; 36Kr",
-      "tags": [
-        "china",
-        "funding",
-        "deal_rss",
-        "deal_signal"
-      ],
-      "round": "战略轮"
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-44x7sk",
       "type": "funding",
       "title": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 - 36Kr",
@@ -136,6 +89,21 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-27T18:21:00.000Z",
       "summaryHint": "飞渡科技完成新一轮融资，加速推进物理AI技术演进与落地 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss",
+        "deal_signal"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-mpavd1",
+      "type": "funding",
+      "title": "MirroS三轮累计融资近亿美元 以Coding重构物理AI | 星连被投企业动态 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZR1pmQ3JPWlVYbGZYRU41NmR6em5HdjZONVdZYmpuT3JFM1FWU3Jzc0pfVFlJd2ZEejN6WDB0Mm1nZEwzZ2NmMWdUaTVrXzdjOGQ4?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-27T15:53:00.000Z",
+      "summaryHint": "MirroS三轮累计融资近亿美元 以Coding重构物理AI | 星连被投企业动态 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -160,17 +128,108 @@
       "round": "天使轮"
     },
     {
-      "id": "rss-google_news_cn_36kr_deals-uu7fc5",
+      "id": "rss-google_news_cn_36kr_deals-e1tkdj",
       "type": "news",
       "title": "项目新势榜 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CdnV5WjdWbHQ2bjg2cjNZT2NWUnBsZUxzek1xdTdZT1c0Vmo0dzhnSzhRcHZTUFZ1dTdFS1Zac2JBRVgtUnRWRVdQc3RxWjkwX1RsQlN5M016U2ViSXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nR3YzeUl3TU1hemVCS0t1QWtGNjBTN3Rxblh3Q2l0SVVORWtvQjYtYUVHMnc1SW16dkFMMVVlc1k0TXZjS1prZjRhQWcxZnZ3VWtyWE1mVlM1WkhPVXNkaTBxWQ?oc=5",
       "source": "google_news_cn_36kr_deals",
-      "publishedAt": "2026-12-31T13:10:14.000Z",
+      "publishedAt": "2027-01-02T05:32:35.000Z",
       "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
         "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-qbitai-golksd",
+      "type": "news",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T14:33:22.000Z",
+      "summaryHint": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-rtzn3v",
+      "type": "news",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T08:24:00.000Z",
+      "summaryHint": "岁月静好的数据也能训出“降临派”AI。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-asd8wv",
+      "type": "news",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T08:22:55.000Z",
+      "summaryHint": "16张卡单月抠出10万利润",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-uttrmj",
+      "type": "news",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T07:36:24.000Z",
+      "summaryHint": "刚道歉又翻车了……",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-zmtyc",
+      "type": "news",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T07:35:00.000Z",
+      "summaryHint": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-iiaujj",
+      "type": "news",
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "url": "https://www.qbitai.com/2027/01/520502.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T07:33:15.000Z",
+      "summaryHint": "每天摄入的热量少了，身体里的什么变了？",
+      "tags": [
+        "china",
+        "funding"
+      ]
+    },
+    {
+      "id": "rss-qbitai-ry8l37",
+      "type": "news",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "url": "https://www.qbitai.com/2027/01/520456.html",
+      "source": "qbitai",
+      "publishedAt": "2027-01-01T07:31:09.000Z",
+      "summaryHint": "Siri这下怕是真要提前退休了。",
+      "tags": [
+        "china",
+        "funding"
       ]
     },
     {
@@ -213,70 +272,6 @@
       ]
     },
     {
-      "id": "rss-qbitai-jdexge",
-      "type": "news",
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "url": "https://www.qbitai.com/2026/12/520348.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T07:40:32.000Z",
-      "summaryHint": "时空稀疏视觉大模型XeeAGI，面世了",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-jgmtpi",
-      "type": "news",
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "url": "https://www.qbitai.com/2026/12/520322.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T06:30:02.000Z",
-      "summaryHint": "连10后都进命题组了",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-7zz95s",
-      "type": "news",
-      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-      "url": "https://www.qbitai.com/2026/12/520306.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T05:21:39.000Z",
-      "summaryHint": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-4mw68p",
-      "type": "news",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T03:41:23.000Z",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-qbitai-mmlt83",
-      "type": "news",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-31T03:16:53.000Z",
-      "summaryHint": "让前沿模型真正服务于生产",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
       "id": "rss-google_news_cn_36kr_deals-dnef2f",
       "type": "news",
       "title": "36氪项目推荐，让创业项目被看见 - 36kr.com",
@@ -305,26 +300,13 @@
       ]
     },
     {
-      "id": "rss-qbitai-kgujhk",
+      "id": "rss-google_news_cn_36kr_deals-vmc8lu",
       "type": "news",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "source": "qbitai",
-      "publishedAt": "2026-12-30T13:32:06.000Z",
-      "summaryHint": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "tags": [
-        "china",
-        "funding"
-      ]
-    },
-    {
-      "id": "rss-google_news_cn_36kr_deals-ypvhpv",
-      "type": "news",
-      "title": "最强的共识赛道，正在分化 - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0U21PaG5JNEVVNGlSTkE5bldDVHRjYXprUXFQMjFlNVlzWEk2WUpkamFwNS1WNzE5dmlNbERnc1hZQ1VVbk0wQjdwUzJlNE1G?oc=5",
+      "title": "2024最强共识赛道深度解析 行业格局分化新趋势全观察 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPWlpUZWxqUF9rQXpYN29PaXh2d3BsWXpTbUxXRjZDaFgxcUk1WmxoeWpBYUNISzZlQ29jaXhVSXdsTGZnMzVtTGZnSVJBYi1UREw4?oc=5",
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-29T18:38:00.000Z",
-      "summaryHint": "最强的共识赛道，正在分化 &nbsp;&nbsp; 36Kr",
+      "summaryHint": "2024最强共识赛道深度解析 行业格局分化新趋势全观察 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
@@ -339,6 +321,20 @@
       "source": "google_news_cn_36kr_deals",
       "publishedAt": "2026-12-29T11:31:00.000Z",
       "summaryHint": "AI没缺钱，但债主开始挑人了 &nbsp;&nbsp; 36Kr",
+      "tags": [
+        "china",
+        "funding",
+        "deal_rss"
+      ]
+    },
+    {
+      "id": "rss-google_news_cn_36kr_deals-qxpdht",
+      "type": "news",
+      "title": "项目新势榜 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51WHAyQXlTdGhaZGRVZjc5QTA4aU82N2hab0hTWFYxMDNmRk45OEpRWk1rb0ZObm5VZXVHT3FoRkZWQ3BsZEVVUmpLeFZ0QWpTVkhYLXl6U2FzcC1semRsV015NA?oc=5",
+      "source": "google_news_cn_36kr_deals",
+      "publishedAt": "2026-12-29T00:05:36.000Z",
+      "summaryHint": "项目新势榜 &nbsp;&nbsp; 36Kr",
       "tags": [
         "china",
         "funding",
